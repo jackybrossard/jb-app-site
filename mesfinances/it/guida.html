@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Guida utente</h1>
 <p class="lede">La guida completa all'app, schermata per schermata.</p>
-<div class="version-tag">Version 1.0.4</div>
+<div class="version-tag">Version 1.1</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <strong>Italiano</strong> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
 </div>
 <nav aria-label="Sommario" class="toc">
@@ -211,6 +211,15 @@
 <p>MesFinances ti permette di conservare ricevute o documenti importanti in PDF. Puoi anche scattare una foto o sceglierne una dalla libreria.</p>
 <div class="tip"><span class="glyph">💡</span><span>La zona Documento compare se viene raggiunta la soglia impostata nella scheda Impostazioni.</span></div>
 <a class="back-top" href="#top">↑ Torna su</a>
+
+<h3>Pagamento rateale (credito, 3×, 4×…)</h3>
+<p>Quando crei una transazione, attiva <strong>«Pagamento rateale»</strong> per un acquisto pagato in più rate:</p>
+<ul>
+<li>indica il <strong>numero di rate</strong>, la <strong>frequenza</strong> e la data della <strong>1ª rata</strong>;</li>
+<li>l'importo della rata si calcola da solo (totale ÷ numero di rate, arrotondamento sull'ultima). Se inserisci tu un importo di rata (credito con spese), l'ultima riprende quell'importo; la 1ª e l'ultima restano modificabili;</li>
+<li>l'app mostra il totale delle rate e il <strong>costo del credito</strong>. Se ci sono spese, puoi scegliere sotto «Codice budget» un <strong>codice budget delle spese</strong> (es. Oneri finanziari): saranno registrate su quel codice con l'ultima rata.</li>
+</ul>
+<p>La transazione conserva l'<strong>importo totale</strong> e l'allegato (fattura, contratto); appare in grigio con la dicitura «Rateale» e l'avanzamento («2/10 rate — residuo …»), ma <strong>non conta né nel saldo né nel budget</strong>. Viene creata automaticamente un'operazione ricorrente: ogni rata viene addebitata quando la integri.</p>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Ricorrenti (Ricorr.)</h2>
@@ -228,6 +237,10 @@
 </ul>
 <div class="tip"><span class="glyph">💡</span><span>Per una frequenza mensile, scegli il giorno del mese (o «fine mese»). Per i cicli (bimestrale, trimestrale, semestrale), indica anche un mese di riferimento che determina il ritmo corretto. Per una data fissa o una frequenza annuale, scegli semplicemente la data.</span></div>
 <a class="back-top" href="#top">↑ Torna su</a>
+
+<h3>Numero di rate limitato</h3>
+<p>Nella scheda di un'operazione ricorrente (tranne «Data fissa»), la sezione <strong>Rate</strong> permette di limitare il numero di rate: numero totale, rate già integrate (per un credito già in corso), data della 1ª rata, importi particolari della 1ª e dell'ultima. La sezione <strong>Costo del credito</strong> indica l'importo delle spese e il loro codice budget.</p>
+<p>La scheda mostra l'avanzamento (<strong>3/10</strong>), il <strong>residuo</strong> e l'importo reale della prossima rata; ogni rata integrata riporta «rata 3/10» nelle note. Dopo l'ultima, l'operazione si disattiva da sola e passa a <strong>«Completato»</strong>.</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Budget</h2>

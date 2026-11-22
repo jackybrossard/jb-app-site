@@ -125,7 +125,7 @@
     <div class="eyebrow">Documentation</div>
     <h1>Mode d'emploi</h1>
     <p class="lede">Le guide complet de l'application, écran par écran.</p>
-    <div class="version-tag">Version 1.0.4</div>
+    <div class="version-tag">Version 1.1</div>
     <div class="version-tag" style="margin-top:6px"><strong>Français</strong> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
   </div>
 
@@ -238,6 +238,15 @@
     <p>MesFinances offre la possibilité d'enregistrer factures ou documents importants en PDF. Tu peux également prendre ou récupérer une photo.</p>
     <div class="tip"><span class="glyph">💡</span><span>La zone Document apparaît si le seuil fixé dans l'onglet Paramètres est atteint.</span></div>
     <a class="back-top" href="#top">↑ Haut de page</a>
+
+    <h3>Paiement fractionné (crédit, 3×, 4×…)</h3>
+    <p>À la création d'une transaction, active <strong>« Paiement fractionné »</strong> pour un achat payé en plusieurs fois :</p>
+    <ul>
+      <li>indique le <strong>nombre d'échéances</strong>, la <strong>fréquence</strong> et la date de la <strong>1re échéance</strong> ;</li>
+      <li>le montant d'échéance se calcule tout seul (total ÷ nombre d'échéances, l'arrondi sur la dernière). Si tu saisis toi-même un montant d'échéance (crédit avec frais), la dernière reprend ce montant ; la 1re et la dernière restent modifiables ;</li>
+      <li>l'app affiche le total des échéances et le <strong>coût du crédit</strong>. S'il y a des frais, tu peux choisir sous « Code budget » un <strong>code budget des frais</strong> (ex. Frais financiers) : ils seront enregistrés sur ce code avec la dernière échéance.</li>
+    </ul>
+    <p>La transaction garde le <strong>montant total</strong> et la pièce jointe (facture, contrat) ; elle apparaît en gris avec la mention « Fractionné » et l'avancement (« 2/10 échéances — reste dû … »), mais <strong>ne compte ni dans le solde ni dans le budget</strong>. Un récurrent est créé automatiquement : chaque échéance est débitée au fur et à mesure, quand tu l'intègres.</p>
   </section>
 
   <!-- 5. RÉCURRENTS -->
@@ -259,6 +268,10 @@
     </ul>
     <div class="tip"><span class="glyph">💡</span><span>Pour une fréquence mensuelle, choisis le jour du mois (ou « fin de mois »). Pour les cycles (bimestriel, trimestriel, semestriel), précise aussi un mois de référence qui détermine le bon rythme. Pour une date fixe ou annuelle, choisis simplement la date.</span></div>
     <a class="back-top" href="#top">↑ Haut de page</a>
+
+    <h3>Nombre d'échéances limité</h3>
+    <p>Dans la fiche d'un récurrent (sauf « Date fixe »), la section <strong>Échéances</strong> permet de limiter le nombre d'échéances : nombre total, échéances déjà intégrées (pour un crédit déjà en cours), date de la 1re échéance, montants particuliers de la 1re et de la dernière. La section <strong>Frais du crédit</strong> indique le montant des frais et leur code budget.</p>
+    <p>La carte affiche l'avancement (<strong>3/10</strong>), le <strong>reste dû</strong> et le montant réel de la prochaine échéance ; chaque échéance intégrée porte « échéance 3/10 » dans ses notes. Après la dernière, le récurrent se désactive tout seul et passe en <strong>« Achevé »</strong>.</p>
   </section>
 
   <!-- 6. BUDGET -->

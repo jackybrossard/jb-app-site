@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Guía de uso</h1>
 <p class="lede">La guía completa de la app, pantalla por pantalla.</p>
-<div class="version-tag">Version 1.0.4</div>
+<div class="version-tag">Version 1.1</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <strong>Español</strong></div>
 </div>
 <nav aria-label="Índice" class="toc">
@@ -211,6 +211,15 @@
 <p>MesFinances te permite guardar justificantes o documentos importantes en PDF. También puedes hacer una foto o elegir una de tu fototeca.</p>
 <div class="tip"><span class="glyph">💡</span><span>La zona Documento aparece si se alcanza el umbral definido en la pestaña Ajustes.</span></div>
 <a class="back-top" href="#top">↑ Volver arriba</a>
+
+<h3>Pago fraccionado (crédito, 3×, 4×…)</h3>
+<p>Al crear una transacción, activa <strong>«Pago fraccionado»</strong> para una compra pagada en varias cuotas:</p>
+<ul>
+<li>indica el <strong>número de cuotas</strong>, la <strong>frecuencia</strong> y la fecha de la <strong>1.ª cuota</strong>;</li>
+<li>el importe de la cuota se calcula solo (total ÷ número de cuotas, el redondeo en la última). Si introduces tú un importe de cuota (crédito con gastos), la última retoma ese importe; la 1.ª y la última siguen siendo modificables;</li>
+<li>la app muestra el total de las cuotas y el <strong>coste del crédito</strong>. Si hay gastos, puedes elegir bajo «Código de presupuesto» un <strong>código de presupuesto de los gastos</strong> (ej. Gastos financieros): se registrarán en ese código con la última cuota.</li>
+</ul>
+<p>La transacción conserva el <strong>importe total</strong> y el adjunto (factura, contrato); aparece en gris con la mención «Fraccionado» y el avance («2/10 cuotas — pendiente …»), pero <strong>no cuenta ni en el saldo ni en el presupuesto</strong>. Se crea automáticamente una operación recurrente: cada cuota se carga cuando la integras.</p>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Recurrentes (Recurr.)</h2>
@@ -228,6 +237,10 @@
 </ul>
 <div class="tip"><span class="glyph">💡</span><span>Para una frecuencia mensual, elige el día del mes (o «fin de mes»). Para los ciclos (bimestral, trimestral, semestral), indica además un mes de referencia que determina el ritmo correcto. Para una fecha fija o una frecuencia anual, elige simplemente la fecha.</span></div>
 <a class="back-top" href="#top">↑ Volver arriba</a>
+
+<h3>Número de cuotas limitado</h3>
+<p>En la ficha de una operación recurrente (salvo «Fecha fija»), la sección <strong>Cuotas</strong> permite limitar el número de cuotas: número total, cuotas ya integradas (para un crédito ya en curso), fecha de la 1.ª cuota, importes particulares de la 1.ª y la última. La sección <strong>Coste del crédito</strong> indica el importe de los gastos y su código de presupuesto.</p>
+<p>La tarjeta muestra el avance (<strong>3/10</strong>), el <strong>importe pendiente</strong> y el importe real de la próxima cuota; cada cuota integrada lleva «cuota 3/10» en sus notas. Tras la última, la operación se desactiva sola y pasa a <strong>«Completado»</strong>.</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Presupuesto</h2>

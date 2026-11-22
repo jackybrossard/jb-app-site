@@ -123,7 +123,7 @@
     <div class="eyebrow">Documentation</div>
     <h1>User guide</h1>
     <p class="lede">The complete guide to the app, screen by screen.</p>
-    <div class="version-tag">Version 1.0.4</div>
+    <div class="version-tag">Version 1.1</div>
     <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <strong>English</strong> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
   </div>
 
@@ -232,6 +232,15 @@
     <p>MesFinances lets you keep receipts or important documents as PDFs. You can also take a photo or pick one from your library.</p>
     <div class="tip"><span class="glyph">💡</span><span>The Document area appears if the threshold set in the Settings tab is reached.</span></div>
     <a class="back-top" href="#top">↑ Back to top</a>
+
+    <h3>Instalment payment (credit, 3×, 4×…)</h3>
+    <p>When creating a transaction, turn on <strong>“Instalment payment”</strong> for a purchase paid in several instalments:</p>
+    <ul>
+      <li>enter the <strong>number of instalments</strong>, the <strong>frequency</strong> and the date of the <strong>1st instalment</strong>;</li>
+      <li>the instalment amount is calculated automatically (total ÷ number of instalments, rounding on the last one). If you enter an instalment amount yourself (credit with fees), the last one uses that amount; the 1st and last remain editable;</li>
+      <li>the app shows the total of the instalments and the <strong>cost of credit</strong>. If there are fees, you can choose a <strong>budget code for fees</strong> below “Budget code” (e.g. Bank charges): they will be recorded on that code with the last instalment.</li>
+    </ul>
+    <p>The transaction keeps the <strong>total amount</strong> and the attachment (invoice, contract); it appears in grey, marked “Instalments”, with its progress (“2/10 instalments — remaining …”), but <strong>counts neither in the balance nor in the budget</strong>. A recurring item is created automatically: each instalment is debited when you post it.</p>
   </section>
 
   <section class="chapter" id="recurring">
@@ -252,6 +261,10 @@
     </ul>
     <div class="tip"><span class="glyph">💡</span><span>For a monthly frequency, choose the day of the month (or “end of month”). For cycles (bimonthly, quarterly, half-yearly), also specify a reference month that determines the right rhythm. For a fixed date or an annual frequency, simply choose the date.</span></div>
     <a class="back-top" href="#top">↑ Back to top</a>
+
+    <h3>Limited number of instalments</h3>
+    <p>In a recurring item (except “Fixed date”), the <strong>Instalments</strong> section lets you limit the number of instalments: total number, instalments already posted (for a credit already under way), date of the 1st instalment, specific amounts for the 1st and last. The <strong>Cost of credit</strong> section sets the fee amount and its budget code.</p>
+    <p>The card shows the progress (<strong>3/10</strong>), the <strong>remaining amount</strong> and the actual amount of the next instalment; each posted instalment carries “instalment 3/10” in its notes. After the last one, the item deactivates itself and is marked <strong>“Completed”</strong>.</p>
   </section>
 
   <section class="chapter" id="budget">

@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Bedienungsanleitung</h1>
 <p class="lede">Die vollständige Anleitung zur App, Bildschirm für Bildschirm.</p>
-<div class="version-tag">Version 1.0.4</div>
+<div class="version-tag">Version 1.1</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <strong>Deutsch</strong> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
 </div>
 <nav aria-label="Inhalt" class="toc">
@@ -211,6 +211,15 @@
 <p>Mit MesFinances kannst du Belege oder wichtige Dokumente als PDF aufbewahren. Du kannst auch ein Foto aufnehmen oder eines aus deiner Mediathek auswählen.</p>
 <div class="tip"><span class="glyph">💡</span><span>Der Bereich Dokument erscheint, sobald die in den Einstellungen festgelegte Schwelle erreicht ist.</span></div>
 <a class="back-top" href="#top">↑ Nach oben</a>
+
+<h3>Ratenzahlung (Kredit, 3×, 4×…)</h3>
+<p>Aktiviere beim Erstellen einer Buchung <strong>„Ratenzahlung“</strong> für einen Kauf, der in mehreren Raten bezahlt wird:</p>
+<ul>
+<li>gib die <strong>Anzahl der Raten</strong>, die <strong>Häufigkeit</strong> und das Datum der <strong>1. Rate</strong> an;</li>
+<li>der Ratenbetrag wird automatisch berechnet (Gesamtbetrag ÷ Anzahl der Raten, Rundung auf der letzten). Gibst du selbst einen Ratenbetrag ein (Kredit mit Gebühren), übernimmt die letzte Rate diesen Betrag; 1. und letzte Rate bleiben änderbar;</li>
+<li>die App zeigt die Summe der Raten und die <strong>Kreditkosten</strong>. Bei Gebühren kannst du unter „Budgetcode“ einen <strong>Budgetcode für Gebühren</strong> wählen (z. B. Finanzkosten): Sie werden mit der letzten Rate auf diesem Code verbucht.</li>
+</ul>
+<p>Die Buchung behält den <strong>Gesamtbetrag</strong> und den Anhang (Rechnung, Vertrag); sie erscheint grau mit dem Hinweis „Raten“ und dem Fortschritt („2/10 Raten — Restbetrag …“), <strong>zählt aber weder im Saldo noch im Budget</strong>. Eine wiederkehrende Buchung wird automatisch angelegt: Jede Rate wird bei der Übernahme abgebucht.</p>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Wiederkehrend (Wiederk.)</h2>
@@ -228,6 +237,10 @@
 </ul>
 <div class="tip"><span class="glyph">💡</span><span>Wähle bei monatlicher Häufigkeit den Tag des Monats (oder „Monatsende“). Gib bei Zyklen (zweimonatlich, vierteljährlich, halbjährlich) zusätzlich einen Referenzmonat an, der den richtigen Rhythmus bestimmt. Bei festem Datum oder jährlicher Häufigkeit wählst du einfach das Datum.</span></div>
 <a class="back-top" href="#top">↑ Nach oben</a>
+
+<h3>Begrenzte Anzahl von Raten</h3>
+<p>In einer wiederkehrenden Buchung (außer „Festes Datum“) lässt sich im Abschnitt <strong>Raten</strong> die Anzahl der Raten begrenzen: Gesamtzahl, bereits übernommene Raten (für einen laufenden Kredit), Datum der 1. Rate, besondere Beträge für die 1. und letzte Rate. Im Abschnitt <strong>Kreditkosten</strong> legst du den Gebührenbetrag und seinen Budgetcode fest.</p>
+<p>Die Karte zeigt den Fortschritt (<strong>3/10</strong>), den <strong>Restbetrag</strong> und den tatsächlichen Betrag der nächsten Rate; jede übernommene Rate trägt „Rate 3/10“ in den Notizen. Nach der letzten Rate deaktiviert sich die Buchung selbst und wird als <strong>„Abgeschlossen“</strong> markiert.</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Budget</h2>
