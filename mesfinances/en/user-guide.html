@@ -123,7 +123,7 @@
     <div class="eyebrow">Documentation</div>
     <h1>User guide</h1>
     <p class="lede">The complete guide to the app, screen by screen.</p>
-    <div class="version-tag">Version 1.1</div>
+    <div class="version-tag">Version 1.2</div>
     <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <strong>English</strong> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
   </div>
 
@@ -136,9 +136,10 @@
       <li><a href="#add">4. Adding a transaction</a></li>
       <li><a href="#recurring">5. Recurring (Recur.)</a></li>
       <li><a href="#budget">6. Budget</a></li>
-      <li><a href="#settings">7. Settings</a></li>
-      <li><a href="#tips">8. Tips and advice</a></li>
-      <li><a href="#help">9. If something goes wrong</a></li>
+      <li><a href="#sharing">7. Sharing with friends</a></li>
+      <li><a href="#settings">8. Settings</a></li>
+      <li><a href="#tips">9. Tips and advice</a></li>
+      <li><a href="#help">10. If something goes wrong</a></li>
     </ol>
   </nav>
 
@@ -220,6 +221,11 @@
     <h3>Exporting</h3>
     <p>In the filter sheet, two buttons let you export the current filtered selection: “Generate PDF” or “Export as CSV”.</p>
     <a class="back-top" href="#top">↑ Back to top</a>
+
+    <h3>Grouped payment</h3>
+    <p>Several purchases paid in one go (e.g. three purchases of 350, 47 and 708 € paid by a single 1,105 € transfer): tap <strong>Select</strong>, tick the transactions, then <strong>🔗 Grouped payment</strong>. The screen shows the total (to compare with your bank statement); enter the payment date, bank and method.</p>
+    <p>A <strong>“Grouped payment · 3 transactions”</strong> line appears on the payment date, in grey: it matches the line on your statement and can be ticked, but <strong>counts neither in the balance nor in the budget</strong>. The purchases keep their date and budget code, are ticked and marked “Paid on … (grouped)”. Tap the grouped line to see the detail; deleting it detaches the purchases (and unticks them if you wish).</p>
+    <p><strong>Duplicate</strong> opens a new pre-filled transaction: nothing is saved until you confirm.</p>
   </section>
 
   <section class="chapter" id="add">
@@ -241,6 +247,18 @@
       <li>the app shows the total of the instalments and the <strong>cost of credit</strong>. If there are fees, you can choose a <strong>budget code for fees</strong> below “Budget code” (e.g. Bank charges): they will be recorded on that code with the last instalment.</li>
     </ul>
     <p>The transaction keeps the <strong>total amount</strong> and the attachment (invoice, contract); it appears in grey, marked “Instalments”, with its progress (“2/10 instalments — remaining …”), but <strong>counts neither in the balance nor in the budget</strong>. A recurring item is created automatically: each instalment is debited when you post it.</p>
+
+    <h3>Credit provider</h3>
+    <p>In “Instalment payment”, the <strong>Credit provider</strong> field is optional. If filled in, the <strong>purchase</strong> keeps the shop as payee and the <strong>instalments</strong> use the credit provider; the recurring item is then named “Provider — Shop Item”. Left empty (3× payment at the shop), the shop is used everywhere.</p>
+
+    <h3>Offsetting entry on another account (internal entries)</h3>
+    <p>For a movement between two of your own accounts — a card statement debited from your current account, a transfer from one bank to another — turn on <strong>“Offsetting entry on another account”</strong> (below Budget code) and choose the account. The app also creates the <strong>reverse entry</strong> (debit ↔ credit) on the other account, linked to the first: same amount, editable date (a card statement may precede the debit by a few days), budget code and notes of your choice.</p>
+    <ul>
+      <li>in Txns, both lines show the <strong>⇄</strong> icon and the name of the other account;</li>
+      <li>if you change the amount of one, the app offers to apply it to the other; when deleting, a button offers to delete the offsetting entry too;</li>
+      <li>“Duplicate in Transactions” and “Duplicate in Recurring” keep the offsetting entry: each posting then creates both entries.</li>
+    </ul>
+    <div class="tip"><strong>⚠️ Important for the budget:</strong> a movement between your own accounts is neither an expense nor income. Leave these entries <strong>without a budget code</strong>, or create a dedicated code — e.g. <strong>“INT — Internal entries”</strong> — and <strong>leave it unticked</strong> in Settings → Budget codes: it will be excluded from the budget. Your actual card purchases keep their own code and are not counted twice.</div>
   </section>
 
   <section class="chapter" id="recurring">
@@ -265,6 +283,10 @@
     <h3>Limited number of instalments</h3>
     <p>In a recurring item (except “Fixed date”), the <strong>Instalments</strong> section lets you limit the number of instalments: total number, instalments already posted (for a credit already under way), date of the 1st instalment, specific amounts for the 1st and last. The <strong>Cost of credit</strong> section sets the fee amount and its budget code.</p>
     <p>The card shows the progress (<strong>3/10</strong>), the <strong>remaining amount</strong> and the actual amount of the next instalment; each posted instalment carries “instalment 3/10” in its notes. After the last one, the item deactivates itself and is marked <strong>“Completed”</strong>.</p>
+
+    <h3>Creating a credit from Recurring</h3>
+    <p>With “Limited number of instalments”, the payee becomes the <strong>Credit provider</strong> and the amount is labelled <strong>“Instalment (excluding 1st and last)”</strong>. Enter the <strong>purchase amount</strong> in the Instalments section: leave the instalment empty and it is calculated automatically (purchase ÷ number of instalments, rounding on the last one). The <strong>Purchase</strong> section (shop, description, date, invoice) also records the “Instalments” transaction of the purchase; turn it off for a credit already under way.</p>
+    <p>The <strong>“Offsetting entry on another account”</strong> switch is available here too: each posting creates the reverse entry on the other account (see chapter 4).</p>
   </section>
 
   <section class="chapter" id="budget">
@@ -318,8 +340,22 @@
     <a class="back-top" href="#top">↑ Back to top</a>
   </section>
 
+
+  <!-- 7. SHARING WITH FRIENDS -->
+  <section class="chapter" id="sharing">
+    <h2>7. Sharing with friends</h2>
+    <p>Holidays, flatshare, dinner with friends: the <strong>“Sharing with friends”</strong> card on the dashboard opens your groups. Your friends don't need the app: you enter everything.</p>
+    <h3>Creating a group</h3>
+    <p><strong>+</strong> button: a name, an icon, the members (“Me” is you) and, for your own entries, a default budget code, bank and method.</p>
+    <h3>Adding an expense</h3>
+    <p>Description, amount, date, <strong>who paid</strong> and <strong>for whom</strong>: equally, by shares (e.g. 2 shares for a couple) or by amounts. If <strong>you</strong> paid, “Record in my transactions” debits the full amount from your bank; your friends' repayments will be credited to the same budget code, which will thus keep only your share.</p>
+    <h3>Settling up</h3>
+    <p><strong>Balances</strong> show what each person should receive (green) or pay (red). “Settle up” suggests repayments: <strong>“Who owes whom”</strong> (everyone repays those who paid for them, mutual debts offset) or <strong>“Fewest transfers”</strong>. Tap a line once the repayment is done: if it involves you, the transaction is created (credit if you receive, debit if you pay).</p>
+    <p>The <strong>↗</strong> button sends a summary (balances, repayments, expenses) via Messages, WhatsApp or Mail. A finished group can be archived.</p>
+  </section>
+
   <section class="chapter" id="settings">
-    <h2>7. Settings</h2>
+    <h2>8. Settings</h2>
     <h3>Account</h3>
     <p>Shows your email and lets you log out or delete your account.</p>
     <div class="warn"><span class="glyph">⚠️</span><span>A confirmation by typing the word DELETE is required before any deletion, to avoid mistakes.</span></div>
@@ -351,7 +387,7 @@
   </section>
 
   <section class="chapter" id="tips">
-    <h2>8. Tips and advice</h2>
+    <h2>9. Tips and advice</h2>
     <ul>
       <li><strong>Back to top</strong>: the small ⬆ arrow at the top right of each screen instantly takes you back to the top of the list.</li>
       <li><strong>Swipe to act</strong>: on most lists, swiping a row to the left offers edit/delete.</li>
@@ -380,7 +416,7 @@
   </section>
 
   <section class="chapter" id="help">
-    <h2>9. If something goes wrong</h2>
+    <h2>10. If something goes wrong</h2>
     <ul>
       <li><strong>An error message is displayed</strong>: read it, it usually indicates precisely what failed (connection, missing data…).</li>
       <li><strong>Frozen or empty screen when loading</strong>: pull down to reload, or fully quit the app and relaunch it.</li>

@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Bedienungsanleitung</h1>
 <p class="lede">Die vollständige Anleitung zur App, Bildschirm für Bildschirm.</p>
-<div class="version-tag">Version 1.1</div>
+<div class="version-tag">Version 1.2</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <strong>Deutsch</strong> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
 </div>
 <nav aria-label="Inhalt" class="toc">
@@ -133,9 +133,10 @@
 <li><a href="#add">4. Eine Buchung hinzufügen</a></li>
 <li><a href="#recurring">5. Wiederkehrend (Wiederk.)</a></li>
 <li><a href="#budget">6. Budget</a></li>
-<li><a href="#settings">7. Einstellungen</a></li>
-<li><a href="#tips">8. Tipps und Ratschläge</a></li>
-<li><a href="#help">9. Wenn etwas nicht funktioniert</a></li>
+      <li><a href="#sharing">7. Mit Freunden teilen</a></li>
+<li><a href="#settings">8. Einstellungen</a></li>
+<li><a href="#tips">9. Tipps und Ratschläge</a></li>
+<li><a href="#help">10. Wenn etwas nicht funktioniert</a></li>
 </ol>
 </nav>
 <section class="chapter" id="login">
@@ -201,6 +202,11 @@
 <h3>Exportieren</h3>
 <p>Im Filterblatt kannst du die aktuelle gefilterte Auswahl über zwei Schaltflächen exportieren: „PDF erstellen“ oder „Als CSV exportieren“.</p>
 <a class="back-top" href="#top">↑ Nach oben</a>
+
+<h3>Sammelzahlung</h3>
+<p>Mehrere Käufe auf einmal bezahlt (z. B. drei Käufe über 350, 47 und 708 € mit einer Überweisung von 1.105 €): tippe auf <strong>Auswählen</strong>, hake die Buchungen an, dann <strong>🔗 Sammelzahlung</strong>. Die Summe wird angezeigt (zum Vergleich mit dem Kontoauszug); gib Zahlungsdatum, Bank und Zahlungsart an.</p>
+<p>Eine Zeile <strong>„Sammelzahlung · 3 Buchungen“</strong> erscheint grau am Zahlungsdatum: Sie entspricht der Zeile des Kontoauszugs und kann abgehakt werden, <strong>zählt aber weder im Saldo noch im Budget</strong>. Die Käufe behalten Datum und Budgetcode, werden abgehakt und mit „Bezahlt am … (gesammelt)“ markiert.</p>
+<p><strong>Duplizieren</strong> öffnet eine neue, vorausgefüllte Buchung: Gespeichert wird erst beim Bestätigen.</p>
 </section>
 <section class="chapter" id="add">
 <h2>4. Eine Buchung hinzufügen</h2>
@@ -220,6 +226,17 @@
 <li>die App zeigt die Summe der Raten und die <strong>Kreditkosten</strong>. Bei Gebühren kannst du unter „Budgetcode“ einen <strong>Budgetcode für Gebühren</strong> wählen (z. B. Finanzkosten): Sie werden mit der letzten Rate auf diesem Code verbucht.</li>
 </ul>
 <p>Die Buchung behält den <strong>Gesamtbetrag</strong> und den Anhang (Rechnung, Vertrag); sie erscheint grau mit dem Hinweis „Raten“ und dem Fortschritt („2/10 Raten — Restbetrag …“), <strong>zählt aber weder im Saldo noch im Budget</strong>. Eine wiederkehrende Buchung wird automatisch angelegt: Jede Rate wird bei der Übernahme abgebucht.</p>
+
+<h3>Kreditgeber</h3>
+<p>Bei „Ratenzahlung“ ist das Feld <strong>Kreditgeber</strong> optional. Ist es ausgefüllt, behält der <strong>Kauf</strong> das Geschäft als Empfänger und die <strong>Raten</strong> erhalten den Kreditgeber; die wiederkehrende Buchung heißt dann „Kreditgeber — Geschäft Artikel“. Leer (3 Raten direkt beim Geschäft) wird überall das Geschäft verwendet.</p>
+<h3>Gegenbuchung auf einem anderen Konto (interne Buchungen)</h3>
+<p>Für eine Bewegung zwischen zwei deiner Konten — Kreditkartenabrechnung, die vom Girokonto abgebucht wird, Überweisung von einer Bank zur anderen — aktiviere <strong>„Gegenbuchung auf einem anderen Konto“</strong> (unter Budgetcode) und wähle das Konto. Die App erstellt gleichzeitig die <strong>umgekehrte Buchung</strong> (Soll ↔ Haben) auf dem anderen Konto, mit der ersten verknüpft: gleicher Betrag, änderbares Datum, Budgetcode und Notizen nach Wahl.</p>
+<ul>
+<li>unter Buchungen tragen beide Zeilen das Symbol <strong>⇄</strong> und den Namen des anderen Kontos;</li>
+<li>änderst du den Betrag der einen, bietet die App an, ihn zu übertragen; beim Löschen kann auch die Gegenbuchung gelöscht werden;</li>
+<li>„Duplizieren“ (Buchungen oder Wiederkehrend) übernimmt die Gegenbuchung.</li>
+</ul>
+<div class="tip"><strong>⚠️ Wichtig für das Budget:</strong> Eine Bewegung zwischen deinen eigenen Konten ist weder Ausgabe noch Einnahme. Lass diese Buchungen <strong>ohne Budgetcode</strong> oder lege einen eigenen Code an — z. B. <strong>„INT — Interne Buchungen“</strong> — und <strong>hake ihn nicht an</strong> (Einstellungen → Budgetcodes): Er wird vom Budget ausgeschlossen.</div>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Wiederkehrend (Wiederk.)</h2>
@@ -241,6 +258,10 @@
 <h3>Begrenzte Anzahl von Raten</h3>
 <p>In einer wiederkehrenden Buchung (außer „Festes Datum“) lässt sich im Abschnitt <strong>Raten</strong> die Anzahl der Raten begrenzen: Gesamtzahl, bereits übernommene Raten (für einen laufenden Kredit), Datum der 1. Rate, besondere Beträge für die 1. und letzte Rate. Im Abschnitt <strong>Kreditkosten</strong> legst du den Gebührenbetrag und seinen Budgetcode fest.</p>
 <p>Die Karte zeigt den Fortschritt (<strong>3/10</strong>), den <strong>Restbetrag</strong> und den tatsächlichen Betrag der nächsten Rate; jede übernommene Rate trägt „Rate 3/10“ in den Notizen. Nach der letzten Rate deaktiviert sich die Buchung selbst und wird als <strong>„Abgeschlossen“</strong> markiert.</p>
+
+<h3>Einen Kredit unter Wiederkehrend anlegen</h3>
+<p>Mit „Begrenzte Anzahl von Raten“ wird der Empfänger zum <strong>Kreditgeber</strong> und der Betrag heißt <strong>„Monatsrate (ohne 1. und letzte)“</strong>. Gib den <strong>Kaufbetrag</strong> im Abschnitt Raten ein: Lässt du die Rate leer, wird sie automatisch berechnet (Kauf ÷ Anzahl der Raten, Rundung auf der letzten). Der Abschnitt <strong>Kauf</strong> (Geschäft, Beschreibung, Datum, Rechnung) erfasst gleichzeitig die „Raten“-Buchung des Kaufs; deaktiviere ihn für einen laufenden Kredit.</p>
+<p>Der Schalter <strong>„Gegenbuchung auf einem anderen Konto“</strong> ist auch hier verfügbar (siehe Kapitel 4).</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Budget</h2>
@@ -285,8 +306,21 @@
 <div class="tip"><span class="glyph">💡</span><span>Mit den ausgewählten Budgets behältst du dein Budget im Griff, ohne von rein technischen Codes (interne Umbuchungen zwischen Banken) gestört zu werden.</span></div>
 <a class="back-top" href="#top">↑ Nach oben</a>
 </section>
+
+
+<!-- 7. MIT FREUNDEN TEILEN -->
+<section class="chapter" id="sharing">
+<h2>7. Mit Freunden teilen</h2>
+<p>Urlaub, WG, Essen mit Freunden: Die Karte <strong>„Mit Freunden teilen“</strong> auf der Übersicht öffnet deine Gruppen. Deine Freunde brauchen die App nicht.</p>
+<h3>Gruppe erstellen</h3>
+<p>Schaltfläche <strong>+</strong>: Name, Symbol, Mitglieder („Ich“ bist du) und für deine eigenen Buchungen Standard-Budgetcode, Bank und Zahlungsart.</p>
+<h3>Ausgabe hinzufügen</h3>
+<p>Bezeichnung, Betrag, Datum, <strong>wer bezahlt hat</strong> und <strong>für wen</strong>: zu gleichen Teilen, nach Anteilen oder nach Beträgen. Hast <strong>du</strong> bezahlt, bucht „In meinen Buchungen erfassen“ den Gesamtbetrag ab; die Rückzahlungen deiner Freunde werden demselben Budgetcode gutgeschrieben.</p>
+<h3>Abrechnen</h3>
+<p>Die <strong>Salden</strong> zeigen, was jeder bekommt (grün) oder zahlt (rot). „Abrechnen“ schlägt Rückzahlungen vor: <strong>„Wer schuldet wem“</strong> oder <strong>„Wenigste Überweisungen“</strong>. Tippe auf eine Zeile, sobald die Rückzahlung erfolgt ist. Die Schaltfläche <strong>↗</strong> sendet eine Zusammenfassung.</p>
+</section>
 <section class="chapter" id="settings">
-<h2>7. Einstellungen</h2>
+<h2>8. Einstellungen</h2>
 <h3>Konto</h3>
 <p>Zeigt deine E-Mail-Adresse und ermöglicht es, dich abzumelden oder dein Konto zu löschen.</p>
 <div class="warn"><span class="glyph">⚠️</span><span>Vor jeder Löschung musst du zur Bestätigung das Wort LÖSCHEN eingeben, um Fehler zu vermeiden.</span></div>
@@ -309,7 +343,7 @@
 <a class="back-top" href="#top">↑ Nach oben</a>
 </section>
 <section class="chapter" id="tips">
-<h2>8. Tipps und Ratschläge</h2>
+<h2>9. Tipps und Ratschläge</h2>
 <ul>
 <li><strong>Nach oben</strong>: Der kleine Pfeil ⬆ oben rechts auf jedem Bildschirm bringt dich sofort zum Anfang der Liste zurück.</li>
 <li><strong>Wischen zum Handeln</strong>: In den meisten Listen bietet das Wischen einer Zeile nach links Bearbeiten/Löschen an.</li>
@@ -334,7 +368,7 @@
 <a class="back-top" href="#top">↑ Nach oben</a>
 </section>
 <section class="chapter" id="help">
-<h2>9. Wenn etwas nicht funktioniert</h2>
+<h2>10. Wenn etwas nicht funktioniert</h2>
 <ul>
 <li><strong>Eine Fehlermeldung wird angezeigt</strong>: Lies sie, sie gibt meist genau an, was fehlgeschlagen ist (Verbindung, fehlende Daten…).</li>
 <li><strong>Bildschirm hängt oder bleibt beim Laden leer</strong>: Ziehe nach unten, um neu zu laden, oder beende die App vollständig und starte sie neu.</li>

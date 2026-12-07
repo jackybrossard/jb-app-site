@@ -125,7 +125,7 @@
     <div class="eyebrow">Documentation</div>
     <h1>Mode d'emploi</h1>
     <p class="lede">Le guide complet de l'application, écran par écran.</p>
-    <div class="version-tag">Version 1.1</div>
+    <div class="version-tag">Version 1.2</div>
     <div class="version-tag" style="margin-top:6px"><strong>Français</strong> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
   </div>
 
@@ -138,9 +138,10 @@
       <li><a href="#ajouter">4. Ajouter une transaction</a></li>
       <li><a href="#recurrents">5. Récurrents (Récurr.)</a></li>
       <li><a href="#budget">6. Budget</a></li>
-      <li><a href="#parametres">7. Paramètres (Params)</a></li>
-      <li><a href="#astuces">8. Astuces et conseils</a></li>
-      <li><a href="#probleme">9. En cas de problème</a></li>
+      <li><a href="#partages">7. Partages entre amis</a></li>
+      <li><a href="#parametres">8. Paramètres (Params)</a></li>
+      <li><a href="#astuces">9. Astuces et conseils</a></li>
+      <li><a href="#probleme">10. En cas de problème</a></li>
     </ol>
   </nav>
 
@@ -225,6 +226,11 @@
     <h3>Exporter</h3>
     <p>Dans la fiche de filtres, deux boutons permettent d'exporter la sélection filtrée en cours : « Générer le PDF » ou « Exporter en CSV ».</p>
     <a class="back-top" href="#top">↑ Haut de page</a>
+
+    <h3>Paiement groupé</h3>
+    <p>Plusieurs achats réglés en une seule fois (ex. trois achats Apple de 350, 47 et 708 € payés par un virement de 1 105 € le 30/11) : touche <strong>Sélect.</strong>, coche les opérations, puis <strong>🔗 Paiement groupé</strong>. L'écran affiche le total (à comparer avec ton relevé) ; indique la date du paiement, la banque et le moyen.</p>
+    <p>Une ligne <strong>« Paiement groupé · 3 opérations »</strong> apparaît à la date du paiement, en gris : elle correspond à la ligne de ton relevé et se coche, mais <strong>ne compte ni dans le solde ni dans le budget</strong>. Les achats gardent leur date et leur code budget, sont cochés et portent la mention « Réglé le 30/11 (groupé) ». Touche la ligne groupée pour voir le détail ; sa suppression détache les achats (et les décoche si tu le demandes).</p>
+    <p><strong>Dupliquer</strong> ouvre une nouvelle transaction pré-remplie : rien n'est enregistré tant que tu ne valides pas.</p>
   </section>
 
   <!-- 4. AJOUTER UNE TRANSACTION -->
@@ -247,6 +253,18 @@
       <li>l'app affiche le total des échéances et le <strong>coût du crédit</strong>. S'il y a des frais, tu peux choisir sous « Code budget » un <strong>code budget des frais</strong> (ex. Frais financiers) : ils seront enregistrés sur ce code avec la dernière échéance.</li>
     </ul>
     <p>La transaction garde le <strong>montant total</strong> et la pièce jointe (facture, contrat) ; elle apparaît en gris avec la mention « Fractionné » et l'avancement (« 2/10 échéances — reste dû … »), mais <strong>ne compte ni dans le solde ni dans le budget</strong>. Un récurrent est créé automatiquement : chaque échéance est débitée au fur et à mesure, quand tu l'intègres.</p>
+
+    <h3>Organisme de crédit</h3>
+    <p>Dans « Paiement fractionné », le champ <strong>Organisme de crédit</strong> (ex. Cetelem) est facultatif. S'il est rempli, l'<strong>achat</strong> garde le magasin comme bénéficiaire (ex. Fnac) et les <strong>échéances</strong> prennent l'organisme ; le récurrent s'appelle alors « Cetelem — Fnac Téléviseur ». Vide (paiement en 3× au magasin), le magasin est utilisé partout.</p>
+
+    <h3>Contrepartie sur un autre compte (écritures internes)</h3>
+    <p>Pour un mouvement entre deux de tes comptes — relevé de carte bancaire débité sur le compte courant, virement d'une banque à l'autre — active <strong>« Contrepartie sur un autre compte »</strong> (sous Code budget) et choisis le compte de contrepartie. L'app crée en même temps l'<strong>écriture inverse</strong> (débit ↔ crédit) sur l'autre compte, liée à la première : même montant, date modifiable (un relevé de carte peut précéder le débit de quelques jours), code budget et notes au choix.</p>
+    <ul>
+      <li>dans Txns, les deux lignes portent l'icône <strong>⇄</strong> et le nom de l'autre compte ;</li>
+      <li>si tu modifies le montant de l'une, l'app propose de le reporter sur l'autre ; à la suppression, un bouton propose de supprimer aussi la contrepartie ;</li>
+      <li>« Dupliquer dans Transactions » reprend la contrepartie ; « Dupliquer dans Récurrents » aussi : chaque intégration crée alors les deux écritures.</li>
+    </ul>
+    <div class="tip"><strong>⚠️ Important pour le budget :</strong> un mouvement entre tes propres comptes n'est ni une dépense ni une recette. Laisse ces écritures <strong>sans code budget</strong>, ou crée un code dédié — par exemple <strong>« EIV — Écritures internes Visa »</strong> — et <strong>ne le coche pas</strong> dans Paramètres → Codes budget : il sera exclu du budget. Tes vraies dépenses par carte gardent leur propre code (alimentation, restaurants…) et ne sont pas comptées deux fois.</div>
   </section>
 
   <!-- 5. RÉCURRENTS -->
@@ -272,6 +290,10 @@
     <h3>Nombre d'échéances limité</h3>
     <p>Dans la fiche d'un récurrent (sauf « Date fixe »), la section <strong>Échéances</strong> permet de limiter le nombre d'échéances : nombre total, échéances déjà intégrées (pour un crédit déjà en cours), date de la 1re échéance, montants particuliers de la 1re et de la dernière. La section <strong>Frais du crédit</strong> indique le montant des frais et leur code budget.</p>
     <p>La carte affiche l'avancement (<strong>3/10</strong>), le <strong>reste dû</strong> et le montant réel de la prochaine échéance ; chaque échéance intégrée porte « échéance 3/10 » dans ses notes. Après la dernière, le récurrent se désactive tout seul et passe en <strong>« Achevé »</strong>.</p>
+
+    <h3>Créer un crédit depuis Récurrents</h3>
+    <p>Avec « Nombre d'échéances limité », le bénéficiaire devient l'<strong>Organisme de crédit</strong> (ex. Cetelem) et le montant s'intitule <strong>« Mensualité (1re et dernière exclues) »</strong>. Indique le <strong>montant de l'achat</strong> dans la section Échéances : laisse la mensualité vide et elle se calcule seule (achat ÷ nombre d'échéances, la dernière absorbe l'arrondi). La section <strong>Achat</strong> (magasin, description, date, facture) enregistre en même temps la transaction « Fractionné » de l'achat ; désactive-la pour un crédit déjà en cours.</p>
+    <p>L'interrupteur <strong>« Contrepartie sur un autre compte »</strong> existe aussi ici : à chaque intégration, l'écriture inverse est créée sur l'autre compte (voir chapitre 4).</p>
   </section>
 
   <!-- 6. BUDGET -->
@@ -326,9 +348,23 @@
     <a class="back-top" href="#top">↑ Haut de page</a>
   </section>
 
+
+  <!-- 7. PARTAGES ENTRE AMIS -->
+  <section class="chapter" id="partages">
+    <h2>7. Partages entre amis</h2>
+    <p>Vacances, colocation, restaurant entre amis : la carte <strong>« Partages entre amis »</strong> du tableau de bord ouvre tes groupes. Tes amis n'ont pas besoin de l'app : c'est toi qui saisis.</p>
+    <h3>Créer un groupe</h3>
+    <p>Bouton <strong>+</strong> : un nom, une icône, les membres (« Moi », c'est toi) et, pour tes propres écritures, un code budget, une banque et un moyen par défaut.</p>
+    <h3>Ajouter une dépense</h3>
+    <p>Libellé, montant, date, <strong>qui a payé</strong> et <strong>pour qui</strong> : à parts égales, par parts (ex. 2 parts pour un couple) ou par montants. Si <strong>tu</strong> as payé, « Enregistrer dans mes transactions » débite le montant total de ta banque ; les remboursements de tes amis seront crédités sur le même code budget, qui ne gardera ainsi que ta part.</p>
+    <h3>Faire les comptes</h3>
+    <p>Les <strong>soldes</strong> montrent ce que chacun doit recevoir (vert) ou verser (rouge). « Faire les comptes » propose les remboursements : <strong>« Qui doit à qui »</strong> (chacun rembourse ceux qui ont payé pour lui, dettes croisées compensées) ou <strong>« Moins de virements »</strong> (le minimum de virements). Touche une ligne une fois le remboursement fait : s'il te concerne, la transaction est créée (crédit si tu reçois, débit si tu paies).</p>
+    <p>Le bouton <strong>↗</strong> envoie un récapitulatif (soldes, remboursements, dépenses) par Messages, WhatsApp ou Mail. Un groupe terminé peut être archivé.</p>
+  </section>
+
   <!-- 7. PARAMÈTRES -->
   <section class="chapter" id="parametres">
-    <h2>7. Paramètres (Params)</h2>
+    <h2>8. Paramètres (Params)</h2>
 
     <h3>Compte</h3>
     <p>Affiche ton e-mail et permet de te déconnecter ou de supprimer ton compte.</p>
@@ -363,7 +399,7 @@
 
   <!-- 8. ASTUCES -->
   <section class="chapter" id="astuces">
-    <h2>8. Astuces et conseils</h2>
+    <h2>9. Astuces et conseils</h2>
     <ul>
       <li><strong>Retour en haut</strong> : la petite flèche ⬆ en haut à droite de chaque écran ramène instantanément en haut de la liste.</li>
       <li><strong>Glisser pour agir</strong> : sur la plupart des listes, glisser une ligne vers la gauche propose modifier/supprimer.</li>
@@ -393,7 +429,7 @@
 
   <!-- 9. EN CAS DE PROBLÈME -->
   <section class="chapter" id="probleme">
-    <h2>9. En cas de problème</h2>
+    <h2>10. En cas de problème</h2>
     <ul>
       <li><strong>Message d'erreur affiché</strong> : lis-le, il indique généralement avec précision ce qui a échoué (connexion, donnée manquante…).</li>
       <li><strong>Écran figé ou vide au chargement</strong> : tire vers le bas pour recharger, ou quitte complètement l'app et relance-la.</li>

@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Guida utente</h1>
 <p class="lede">La guida completa all'app, schermata per schermata.</p>
-<div class="version-tag">Version 1.1</div>
+<div class="version-tag">Version 1.2</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <strong>Italiano</strong> · <a href="https://jb-app.fr/mesfinances/es/guia.html" hreflang="es" lang="es" style="color:inherit">Español</a></div>
 </div>
 <nav aria-label="Sommario" class="toc">
@@ -133,9 +133,10 @@
 <li><a href="#add">4. Aggiungere una transazione</a></li>
 <li><a href="#recurring">5. Ricorrenti (Ricorr.)</a></li>
 <li><a href="#budget">6. Budget</a></li>
-<li><a href="#settings">7. Impostazioni</a></li>
-<li><a href="#tips">8. Suggerimenti e consigli</a></li>
-<li><a href="#help">9. In caso di problemi</a></li>
+      <li><a href="#sharing">7. Spese tra amici</a></li>
+<li><a href="#settings">8. Impostazioni</a></li>
+<li><a href="#tips">9. Suggerimenti e consigli</a></li>
+<li><a href="#help">10. In caso di problemi</a></li>
 </ol>
 </nav>
 <section class="chapter" id="login">
@@ -201,6 +202,11 @@
 <h3>Esportare</h3>
 <p>Nella scheda dei filtri, due pulsanti permettono di esportare la selezione filtrata corrente: «Genera PDF» o «Esporta in CSV».</p>
 <a class="back-top" href="#top">↑ Torna su</a>
+
+<h3>Pagamento raggruppato</h3>
+<p>Più acquisti pagati in una volta (es. tre acquisti da 350, 47 e 708 € pagati con un bonifico di 1.105 €): tocca <strong>Selez.</strong>, spunta le operazioni, poi <strong>🔗 Pagamento raggruppato</strong>. Il totale viene mostrato (da confrontare con l'estratto conto); indica data, banca e mezzo di pagamento.</p>
+<p>Una riga <strong>«Pagamento raggruppato · 3 operazioni»</strong> appare in grigio alla data del pagamento: corrisponde alla riga dell'estratto e si può spuntare, ma <strong>non conta né nel saldo né nel budget</strong>. Gli acquisti mantengono data e codice budget, vengono spuntati e annotati «Pagato il … (raggruppato)».</p>
+<p><strong>Duplica</strong> apre una nuova transazione precompilata: nulla viene salvato finché non confermi.</p>
 </section>
 <section class="chapter" id="add">
 <h2>4. Aggiungere una transazione</h2>
@@ -220,6 +226,17 @@
 <li>l'app mostra il totale delle rate e il <strong>costo del credito</strong>. Se ci sono spese, puoi scegliere sotto «Codice budget» un <strong>codice budget delle spese</strong> (es. Oneri finanziari): saranno registrate su quel codice con l'ultima rata.</li>
 </ul>
 <p>La transazione conserva l'<strong>importo totale</strong> e l'allegato (fattura, contratto); appare in grigio con la dicitura «Rateale» e l'avanzamento («2/10 rate — residuo …»), ma <strong>non conta né nel saldo né nel budget</strong>. Viene creata automaticamente un'operazione ricorrente: ogni rata viene addebitata quando la integri.</p>
+
+<h3>Istituto di credito</h3>
+<p>In «Pagamento rateale», il campo <strong>Istituto di credito</strong> è facoltativo. Se compilato, l'<strong>acquisto</strong> mantiene il negozio come beneficiario e le <strong>rate</strong> prendono l'istituto; l'operazione ricorrente si chiama allora «Istituto — Negozio Articolo». Vuoto (3 rate in negozio), il negozio è usato ovunque.</p>
+<h3>Contropartita su un altro conto (scritture interne)</h3>
+<p>Per un movimento tra due tuoi conti — estratto della carta addebitato sul conto corrente, bonifico da una banca all'altra — attiva <strong>«Contropartita su un altro conto»</strong> (sotto Codice budget) e scegli il conto. L'app crea contemporaneamente la <strong>scrittura inversa</strong> (addebito ↔ accredito) sull'altro conto, collegata alla prima: stesso importo, data modificabile, codice budget e note a scelta.</p>
+<ul>
+<li>in Transazioni, le due righe mostrano l'icona <strong>⇄</strong> e il nome dell'altro conto;</li>
+<li>se modifichi l'importo di una, l'app propone di riportarlo sull'altra; alla cancellazione, puoi eliminare anche la contropartita;</li>
+<li>«Duplica» (Transazioni o Ricorrenti) riprende la contropartita.</li>
+</ul>
+<div class="tip"><strong>⚠️ Importante per il budget:</strong> un movimento tra i tuoi conti non è né una spesa né un'entrata. Lascia queste scritture <strong>senza codice budget</strong>, oppure crea un codice dedicato — es. <strong>«INT — Scritture interne»</strong> — e <strong>non spuntarlo</strong> in Impostazioni → Codici budget: sarà escluso dal budget.</div>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Ricorrenti (Ricorr.)</h2>
@@ -241,6 +258,10 @@
 <h3>Numero di rate limitato</h3>
 <p>Nella scheda di un'operazione ricorrente (tranne «Data fissa»), la sezione <strong>Rate</strong> permette di limitare il numero di rate: numero totale, rate già integrate (per un credito già in corso), data della 1ª rata, importi particolari della 1ª e dell'ultima. La sezione <strong>Costo del credito</strong> indica l'importo delle spese e il loro codice budget.</p>
 <p>La scheda mostra l'avanzamento (<strong>3/10</strong>), il <strong>residuo</strong> e l'importo reale della prossima rata; ogni rata integrata riporta «rata 3/10» nelle note. Dopo l'ultima, l'operazione si disattiva da sola e passa a <strong>«Completato»</strong>.</p>
+
+<h3>Creare un credito da Ricorrenti</h3>
+<p>Con «Numero di rate limitato», il beneficiario diventa l'<strong>Istituto di credito</strong> e l'importo si chiama <strong>«Rata mensile (esclusa la 1ª e l'ultima)»</strong>. Indica l'<strong>importo dell'acquisto</strong> nella sezione Rate: lascia vuota la rata e si calcola da sola (acquisto ÷ numero di rate, arrotondamento sull'ultima). La sezione <strong>Acquisto</strong> (negozio, descrizione, data, fattura) registra anche la transazione «Rateale» dell'acquisto; disattivala per un credito già in corso.</p>
+<p>L'interruttore <strong>«Contropartita su un altro conto»</strong> è disponibile anche qui (vedi capitolo 4).</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Budget</h2>
@@ -285,8 +306,21 @@
 <div class="tip"><span class="glyph">💡</span><span>I budget selezionati ti permettono di gestire bene il budget senza essere disturbato da codici puramente tecnici (giroconti interni tra banche).</span></div>
 <a class="back-top" href="#top">↑ Torna su</a>
 </section>
+
+
+<!-- 7. SPESE TRA AMICI -->
+<section class="chapter" id="sharing">
+<h2>7. Spese tra amici</h2>
+<p>Vacanze, casa condivisa, cena tra amici: la scheda <strong>«Spese tra amici»</strong> della panoramica apre i tuoi gruppi. I tuoi amici non hanno bisogno dell'app.</p>
+<h3>Creare un gruppo</h3>
+<p>Pulsante <strong>+</strong>: nome, icona, membri («Io» sei tu) e, per le tue scritture, codice budget, banca e mezzo predefiniti.</p>
+<h3>Aggiungere una spesa</h3>
+<p>Descrizione, importo, data, <strong>chi ha pagato</strong> e <strong>per chi</strong>: in parti uguali, per quote o per importi. Se hai pagato <strong>tu</strong>, «Registra nelle mie transazioni» addebita l'importo totale; i rimborsi dei tuoi amici saranno accreditati sullo stesso codice budget.</p>
+<h3>Fare i conti</h3>
+<p>I <strong>saldi</strong> mostrano quanto ognuno deve ricevere (verde) o versare (rosso). «Fai i conti» propone i rimborsi: <strong>«Chi deve a chi»</strong> o <strong>«Meno bonifici»</strong>. Tocca una riga una volta fatto il rimborso. Il pulsante <strong>↗</strong> invia un riepilogo.</p>
+</section>
 <section class="chapter" id="settings">
-<h2>7. Impostazioni</h2>
+<h2>8. Impostazioni</h2>
 <h3>Account</h3>
 <p>Mostra la tua e-mail e permette di uscire o di eliminare l'account.</p>
 <div class="warn"><span class="glyph">⚠️</span><span>Prima di qualsiasi eliminazione è richiesta una conferma digitando la parola ELIMINA, per evitare errori.</span></div>
@@ -309,7 +343,7 @@
 <a class="back-top" href="#top">↑ Torna su</a>
 </section>
 <section class="chapter" id="tips">
-<h2>8. Suggerimenti e consigli</h2>
+<h2>9. Suggerimenti e consigli</h2>
 <ul>
 <li><strong>Torna su</strong>: la piccola freccia ⬆ in alto a destra di ogni schermata ti riporta subito all'inizio dell'elenco.</li>
 <li><strong>Scorrere per agire</strong>: nella maggior parte degli elenchi, far scorrere una riga verso sinistra propone modifica/eliminazione.</li>
@@ -334,7 +368,7 @@
 <a class="back-top" href="#top">↑ Torna su</a>
 </section>
 <section class="chapter" id="help">
-<h2>9. In caso di problemi</h2>
+<h2>10. In caso di problemi</h2>
 <ul>
 <li><strong>Viene mostrato un messaggio di errore</strong>: leggilo, di solito indica con precisione cosa non ha funzionato (connessione, dato mancante…).</li>
 <li><strong>Schermata bloccata o vuota al caricamento</strong>: tira verso il basso per ricaricare, oppure chiudi completamente l'app e riaprila.</li>

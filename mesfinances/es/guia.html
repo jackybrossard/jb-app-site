@@ -121,7 +121,7 @@
 <div class="eyebrow">Documentation</div>
 <h1>Guía de uso</h1>
 <p class="lede">La guía completa de la app, pantalla por pantalla.</p>
-<div class="version-tag">Version 1.1</div>
+<div class="version-tag">Version 1.2</div>
 <div class="version-tag" style="margin-top:6px"><a href="https://jb-app.fr/mesfinances/mode-emploi.html" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="https://jb-app.fr/mesfinances/en/user-guide.html" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="https://jb-app.fr/mesfinances/de/anleitung.html" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="https://jb-app.fr/mesfinances/it/guida.html" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <strong>Español</strong></div>
 </div>
 <nav aria-label="Índice" class="toc">
@@ -133,9 +133,10 @@
 <li><a href="#add">4. Añadir una transacción</a></li>
 <li><a href="#recurring">5. Recurrentes (Recurr.)</a></li>
 <li><a href="#budget">6. Presupuesto</a></li>
-<li><a href="#settings">7. Ajustes</a></li>
-<li><a href="#tips">8. Trucos y consejos</a></li>
-<li><a href="#help">9. Si algo no funciona</a></li>
+      <li><a href="#sharing">7. Gastos entre amigos</a></li>
+<li><a href="#settings">8. Ajustes</a></li>
+<li><a href="#tips">9. Trucos y consejos</a></li>
+<li><a href="#help">10. Si algo no funciona</a></li>
 </ol>
 </nav>
 <section class="chapter" id="login">
@@ -201,6 +202,11 @@
 <h3>Exportar</h3>
 <p>En la hoja de filtros, dos botones permiten exportar la selección filtrada actual: «Generar PDF» o «Exportar a CSV».</p>
 <a class="back-top" href="#top">↑ Volver arriba</a>
+
+<h3>Pago agrupado</h3>
+<p>Varias compras pagadas de una vez (ej. tres compras de 350, 47 y 708 € pagadas con una transferencia de 1.105 €): toca <strong>Selec.</strong>, marca las operaciones y luego <strong>🔗 Pago agrupado</strong>. Se muestra el total (para compararlo con tu extracto); indica fecha, banco y medio de pago.</p>
+<p>Una línea <strong>«Pago agrupado · 3 operaciones»</strong> aparece en gris en la fecha del pago: corresponde a la línea del extracto y se puede marcar, pero <strong>no cuenta ni en el saldo ni en el presupuesto</strong>. Las compras conservan su fecha y su código, se marcan y llevan «Pagado el … (agrupado)».</p>
+<p><strong>Duplicar</strong> abre una nueva transacción prerrellenada: no se guarda nada hasta que confirmas.</p>
 </section>
 <section class="chapter" id="add">
 <h2>4. Añadir una transacción</h2>
@@ -220,6 +226,17 @@
 <li>la app muestra el total de las cuotas y el <strong>coste del crédito</strong>. Si hay gastos, puedes elegir bajo «Código de presupuesto» un <strong>código de presupuesto de los gastos</strong> (ej. Gastos financieros): se registrarán en ese código con la última cuota.</li>
 </ul>
 <p>La transacción conserva el <strong>importe total</strong> y el adjunto (factura, contrato); aparece en gris con la mención «Fraccionado» y el avance («2/10 cuotas — pendiente …»), pero <strong>no cuenta ni en el saldo ni en el presupuesto</strong>. Se crea automáticamente una operación recurrente: cada cuota se carga cuando la integras.</p>
+
+<h3>Entidad de crédito</h3>
+<p>En «Pago fraccionado», el campo <strong>Entidad de crédito</strong> es opcional. Si se rellena, la <strong>compra</strong> conserva la tienda como beneficiario y las <strong>cuotas</strong> toman la entidad; la operación recurrente se llama entonces «Entidad — Tienda Artículo». Vacío (3 plazos en la tienda), se usa la tienda en todo.</p>
+<h3>Contrapartida en otra cuenta (asientos internos)</h3>
+<p>Para un movimiento entre dos de tus cuentas — extracto de tarjeta cargado en la cuenta corriente, transferencia de un banco a otro — activa <strong>«Contrapartida en otra cuenta»</strong> (bajo Código de presupuesto) y elige la cuenta. La app crea a la vez el <strong>asiento inverso</strong> (cargo ↔ abono) en la otra cuenta, vinculado al primero: mismo importe, fecha modificable, código de presupuesto y notas a elegir.</p>
+<ul>
+<li>en Transacciones, las dos líneas muestran el icono <strong>⇄</strong> y el nombre de la otra cuenta;</li>
+<li>si cambias el importe de una, la app propone aplicarlo a la otra; al eliminar, puedes eliminar también la contrapartida;</li>
+<li>«Duplicar» (Transacciones o Recurrentes) conserva la contrapartida.</li>
+</ul>
+<div class="tip"><strong>⚠️ Importante para el presupuesto:</strong> un movimiento entre tus propias cuentas no es ni un gasto ni un ingreso. Deja estos asientos <strong>sin código de presupuesto</strong>, o crea un código propio — ej. <strong>«INT — Asientos internos»</strong> — y <strong>no lo marques</strong> en Ajustes → Códigos de presupuesto: quedará excluido del presupuesto.</div>
 </section>
 <section class="chapter" id="recurring">
 <h2>5. Recurrentes (Recurr.)</h2>
@@ -241,6 +258,10 @@
 <h3>Número de cuotas limitado</h3>
 <p>En la ficha de una operación recurrente (salvo «Fecha fija»), la sección <strong>Cuotas</strong> permite limitar el número de cuotas: número total, cuotas ya integradas (para un crédito ya en curso), fecha de la 1.ª cuota, importes particulares de la 1.ª y la última. La sección <strong>Coste del crédito</strong> indica el importe de los gastos y su código de presupuesto.</p>
 <p>La tarjeta muestra el avance (<strong>3/10</strong>), el <strong>importe pendiente</strong> y el importe real de la próxima cuota; cada cuota integrada lleva «cuota 3/10» en sus notas. Tras la última, la operación se desactiva sola y pasa a <strong>«Completado»</strong>.</p>
+
+<h3>Crear un crédito desde Recurrentes</h3>
+<p>Con «Número de cuotas limitado», el beneficiario pasa a ser la <strong>Entidad de crédito</strong> y el importe se llama <strong>«Cuota mensual (sin la 1.ª ni la última)»</strong>. Indica el <strong>importe de la compra</strong> en la sección Cuotas: deja la cuota vacía y se calcula sola (compra ÷ número de cuotas, el redondeo en la última). La sección <strong>Compra</strong> (tienda, descripción, fecha, factura) registra también la transacción «Fraccionado» de la compra; desactívala para un crédito ya en curso.</p>
+<p>El interruptor <strong>«Contrapartida en otra cuenta»</strong> también está disponible aquí (ver capítulo 4).</p>
 </section>
 <section class="chapter" id="budget">
 <h2>6. Presupuesto</h2>
@@ -285,8 +306,21 @@
 <div class="tip"><span class="glyph">💡</span><span>Los presupuestos seleccionados te permiten gestionar bien tu presupuesto sin que te molesten los códigos puramente técnicos (movimientos internos entre bancos).</span></div>
 <a class="back-top" href="#top">↑ Volver arriba</a>
 </section>
+
+
+<!-- 7. GASTOS ENTRE AMIGOS -->
+<section class="chapter" id="sharing">
+<h2>7. Gastos entre amigos</h2>
+<p>Vacaciones, piso compartido, cena entre amigos: la tarjeta <strong>«Gastos entre amigos»</strong> del panel abre tus grupos. Tus amigos no necesitan la app.</p>
+<h3>Crear un grupo</h3>
+<p>Botón <strong>+</strong>: nombre, icono, miembros («Yo» eres tú) y, para tus propios asientos, código de presupuesto, banco y medio por defecto.</p>
+<h3>Añadir un gasto</h3>
+<p>Concepto, importe, fecha, <strong>quién pagó</strong> y <strong>para quién</strong>: a partes iguales, por partes o por importes. Si pagaste <strong>tú</strong>, «Registrar en mis transacciones» carga el importe total; los reembolsos de tus amigos se abonarán en el mismo código de presupuesto.</p>
+<h3>Hacer cuentas</h3>
+<p>Los <strong>saldos</strong> muestran lo que cada uno debe recibir (verde) o pagar (rojo). «Hacer cuentas» propone los reembolsos: <strong>«Quién debe a quién»</strong> o <strong>«Menos transferencias»</strong>. Toca una línea cuando se haya hecho el reembolso. El botón <strong>↗</strong> envía un resumen.</p>
+</section>
 <section class="chapter" id="settings">
-<h2>7. Ajustes</h2>
+<h2>8. Ajustes</h2>
 <h3>Cuenta</h3>
 <p>Muestra tu correo y permite cerrar sesión o eliminar tu cuenta.</p>
 <div class="warn"><span class="glyph">⚠️</span><span>Antes de cualquier eliminación se pide una confirmación escribiendo la palabra ELIMINAR, para evitar errores.</span></div>
@@ -309,7 +343,7 @@
 <a class="back-top" href="#top">↑ Volver arriba</a>
 </section>
 <section class="chapter" id="tips">
-<h2>8. Trucos y consejos</h2>
+<h2>9. Trucos y consejos</h2>
 <ul>
 <li><strong>Volver arriba</strong>: la pequeña flecha ⬆ arriba a la derecha de cada pantalla te lleva al instante al principio de la lista.</li>
 <li><strong>Deslizar para actuar</strong>: en la mayoría de las listas, deslizar una línea hacia la izquierda ofrece editar/eliminar.</li>
@@ -334,7 +368,7 @@
 <a class="back-top" href="#top">↑ Volver arriba</a>
 </section>
 <section class="chapter" id="help">
-<h2>9. Si algo no funciona</h2>
+<h2>10. Si algo no funciona</h2>
 <ul>
 <li><strong>Aparece un mensaje de error</strong>: léelo, normalmente indica con precisión qué ha fallado (conexión, dato que falta…).</li>
 <li><strong>Pantalla bloqueada o vacía al cargar</strong>: tira hacia abajo para recargar, o cierra la app por completo y vuelve a abrirla.</li>
