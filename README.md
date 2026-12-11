@@ -4,6 +4,7 @@ Site jb-app.fr (GitHub Pages) — JB App, Jacky Brossard.
 
 - `/` et `/en/` : accueil commun JB App (FR / EN)
 - `/mesfinances/` : site de l'app MesFinances (FR, `en/`, guides `de/` `it/` `es/`)
+- `/imprimemails/` : site de l'app ImprimeMails (FR : accueil, assistance, confidentialité) — pas encore sur l'accueil commun
 - `/scoregolf/` : site de l'app Score Golf (FR, `en/`, `de/`, `it/`, `es/`, modes d'emploi HTML + PDF, `img/`)
 - `mentions-legales.html`, `robots.txt`, `sitemap.xml`, `CNAME` : communs à tout le site
 - `email-confirme.html` : page de confirmation de compte (MesFinances / Supabase) — ne pas déplacer

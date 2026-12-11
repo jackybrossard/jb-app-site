@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assistance — ImprimeMails</title>
+<link rel="canonical" href="https://jb-app.fr/imprimemails/support.html">
+<meta name="description" content="Assistance ImprimeMails : mots de passe d'application, messageries prises en charge, recherche, impression et contact.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EEECE0; --ink:#17241C; --ink-soft:#4A5548; --rule:#CFCABA; --card:#FCFBF6;
+    --accent:#2F6FD6; --accent-deep:#1B4FA8;
+    --radius:14px;
+    --serif:'Fraunces', serif;
+    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono:'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.55; -webkit-font-smoothing:antialiased;
+    background-image:linear-gradient(var(--paper), var(--paper)), repeating-linear-gradient(180deg, transparent, transparent 37px, rgba(23,36,28,0.05) 38px);}
+  a{color:inherit;}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 28px;}
+  @media (max-width:640px){ .wrap{padding:0 16px;} }
+  header.nav{position:sticky; top:0; z-index:50; background:rgba(238,236,224,0.86); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule);}
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1040px; margin:0 auto;}
+  @media (max-width:640px){ .nav-inner{padding:14px 16px;} }
+  .brand{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:-0.01em; text-decoration:none;}
+  .brand-logo{width:28px; height:28px; border-radius:8px; display:block; object-fit:cover;}
+  nav.links{display:flex; gap:28px; font-size:14.5px;}
+  nav.links a{text-decoration:none; color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:2px; transition:border-color .15s ease, color .15s ease;}
+  nav.links a:hover{color:var(--ink); border-color:var(--ink);}
+  @media (max-width:640px){ nav.links{display:none;} }
+  .eyebrow{font-family:var(--mono); font-size:12.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--accent-deep); font-weight:600; display:flex; align-items:center; gap:10px; margin-bottom:18px;}
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--accent-deep);}
+  h1{font-family:var(--serif); font-weight:600; font-size:clamp(30px, 4.6vw, 50px); line-height:1.06; letter-spacing:-0.015em; margin:0 0 18px;}
+  h1 em{font-style:italic; font-weight:500; color:var(--accent-deep);}
+  h2{font-family:var(--serif); font-weight:600; font-size:clamp(22px,3vw,30px); letter-spacing:-0.01em; margin:0 0 10px;}
+  .lede{font-size:17px; color:var(--ink-soft); max-width:58ch; margin:0;}
+  .page-head{padding:64px 0 40px;}
+  .updated{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); margin-top:18px;}
+  .section{padding:8px 0 64px;}
+  .ledger{border-top:1px solid var(--ink);}
+  .row{display:grid; grid-template-columns:120px 1fr; gap:24px; padding:24px 0; border-bottom:1px solid var(--rule);}
+  @media (max-width:640px){ .row{grid-template-columns:1fr; gap:8px;} }
+  .row .code{font-family:var(--mono); font-size:12.5px; font-weight:600; color:var(--accent-deep); letter-spacing:.04em; padding-top:3px;}
+  .row .code .n{display:block; color:var(--ink-soft); font-weight:400; font-size:11px; margin-top:3px;}
+  .row h2, .row h3{font-family:var(--sans); font-weight:600; font-size:17px; margin:0 0 8px;}
+  .row p{margin:0 0 12px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row p:last-child{margin-bottom:0;}
+  .row ul{margin:0 0 12px; padding-left:20px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row ul li{margin-bottom:6px;}
+  .row a.inline, .lede a.inline{color:var(--accent-deep); text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:2px;}
+  .row a.inline:hover{text-decoration-color:var(--accent-deep);}
+  code{font-family:var(--mono); font-size:13.5px; background:rgba(23,36,28,0.06); padding:1px 6px; border-radius:5px;}
+  .hero{padding:72px 0 56px;}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px;} }
+  .hero-logo{width:160px; height:160px; border-radius:36px; box-shadow:0 24px 60px -20px rgba(23,36,28,0.35); display:block; margin:0 auto;}
+  .status{display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:13.5px; font-weight:500; background:var(--ink); color:var(--paper); padding:12px 18px; border-radius:999px; margin-top:30px;}
+  .status .dot{width:7px; height:7px; border-radius:50%; background:#E2B93B; box-shadow:0 0 0 3px rgba(226,185,59,0.25);}
+  .features{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  @media (max-width:860px){ .features{grid-template-columns:1fr;} }
+  .feature{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius); padding:24px 22px;}
+  .feature .n{font-family:var(--mono); font-size:11.5px; color:var(--accent-deep); font-weight:600; letter-spacing:.06em; margin-bottom:10px;}
+  .feature h3{font-family:var(--sans); font-weight:600; font-size:16.5px; margin:0 0 8px;}
+  .feature p{margin:0; color:var(--ink-soft); font-size:14.5px;}
+  .trust{background:var(--ink); color:var(--paper); padding:48px 0;}
+  .trust-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
+  @media (max-width:760px){ .trust-grid{grid-template-columns:repeat(2,1fr);} }
+  .trust .n{font-family:var(--mono); font-size:11px; color:#A9BEDF; letter-spacing:.08em; margin-bottom:8px;}
+  .trust p{margin:0; font-family:var(--serif); font-size:16.5px; line-height:1.35;}
+  footer{padding:44px 0 56px; border-top:1px solid var(--rule);}
+  .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
+  .foot-links{display:flex; flex-wrap:wrap; gap:22px; font-size:14px; color:var(--ink-soft);}
+  .foot-links a{text-decoration:none;}
+  .foot-links a:hover{text-decoration:underline;}
+  .copy{font-size:13px; color:var(--ink-soft); font-family:var(--mono);}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+<a class="brand" href="./"><img src="logo.png" alt="" class="brand-logo">ImprimeMails</a>
+<nav class="links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Confidentialité</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap">
+<div class="eyebrow">Assistance</div><h1>Besoin d'aide ?</h1>
+<p class="lede">Les réponses aux questions les plus fréquentes sur ImprimeMails.</p></div></section>
+<section class="section"><div class="wrap"><div class="ledger">
+<div class="row"><div class="code">ÉCRIRE<span class="n">Contact</span></div><div>
+<p>Une question, un problème, une messagerie qui ne fonctionne pas ? Écrivez-nous : <a class="inline" href="mailto:imprimemails@jb-app.fr">imprimemails@jb-app.fr</a>. Nous répondons généralement sous quelques jours.</p>
+</div></div>
+<div class="row"><div class="code">COMPTE<span class="n">Mot de passe</span></div><div>
+<h2>Qu'est-ce qu'un « mot de passe d'application » ?</h2>
+<p>C'est un code créé chez votre fournisseur, réservé à ImprimeMails. Il remplace votre mot de passe habituel, que l'application n'a jamais besoin de connaître, et vous pouvez le révoquer à tout moment. L'assistant de l'application vous guide pas à pas :</p>
+<ul>
+<li><strong>iCloud Mail</strong> : <a class="inline" href="https://account.apple.com">account.apple.com</a> → Connexion et sécurité → Mots de passe pour app.</li>
+<li><strong>Gmail</strong> : la validation en deux étapes doit être activée, puis <a class="inline" href="https://myaccount.google.com/apppasswords">myaccount.google.com/apppasswords</a>.</li>
+<li><strong>Yahoo Mail</strong> : <a class="inline" href="https://login.yahoo.com/account/security">Sécurité du compte</a> → Connexions externes → Créer un mot de passe d'application.</li>
+</ul>
+</div></div>
+<div class="row"><div class="code">COMPTE<span class="n">Refusé</span></div><div>
+<h2>« Adresse ou mot de passe refusé »</h2>
+<p>Vérifiez l'adresse (sans espace) et utilisez bien un mot de passe d'application, pas votre mot de passe habituel. Pour Gmail, les espaces du code de 16 lettres sont retirés automatiquement. Si vous avez révoqué ou recréé le mot de passe chez votre fournisseur, saisissez le nouveau dans l'app (Comptes → votre compte).</p>
+<p>Pour iCloud, utilisez de préférence votre adresse @icloud.com, même si vous recevez aussi des mails sur un domaine personnel.</p>
+</div></div>
+<div class="row"><div class="code">COMPTE<span class="n">Autres messageries</span></div><div>
+<h2>Ma messagerie n'est pas dans la liste</h2>
+<p>Choisissez « Autre (IMAP) » et indiquez le serveur de votre fournisseur, port 993. Exemples courants :</p>
+<ul>
+<li>Orange : <code>imap.orange.fr</code></li>
+<li>Free : <code>imap.free.fr</code></li>
+<li>SFR : <code>imap.sfr.fr</code></li>
+<li>La Poste : <code>imap.laposte.net</code></li>
+</ul>
+<p>Outlook et Hotmail ne sont pas pris en charge pour l'instant : Microsoft n'accepte plus ce type de connexion.</p>
+</div></div>
+<div class="row"><div class="code">RECHERCHE<span class="n">Mail introuvable</span></div><div>
+<h2>Je ne trouve pas un mail</h2>
+<ul>
+<li>ImprimeMails cherche dans tous vos dossiers, sauf la corbeille, les indésirables et les brouillons. Pour Gmail, il cherche dans « Tous les messages », mails archivés compris.</li>
+<li>Gmail recherche plutôt des mots entiers : tapez « facture » plutôt que « factu ».</li>
+<li>Pour chaque dossier, les 300 mails les plus récents correspondant à la recherche sont affichés : précisez la période pour remonter plus loin.</li>
+</ul>
+</div></div>
+<div class="row"><div class="code">RECHERCHE<span class="n">Emplacement</span></div><div>
+<h2>Je ne vois pas ce mail dans l'app Mail</h2>
+<p>Sous chaque résultat, ImprimeMails indique où se trouve le mail. « Archivé (hors Réception) » signifie qu'un mail Gmail n'est plus dans la boîte de réception : il se trouve dans le dossier « Tous les messages », parfois masqué dans l'app Mail.</p>
+</div></div>
+<div class="row"><div class="code">DOUBLONS<span class="n">Exemplaires</span></div><div>
+<h2>Que fait « Supprimer les doublons » ?</h2>
+<p>Un même mail présent plusieurs fois n'est affiché et imprimé qu'une fois. Le bouton « Supprimer les doublons » garde un exemplaire et met les autres dans la corbeille de votre messagerie, après confirmation. Les comptes Gmail ne sont jamais modifiés.</p>
+</div></div>
+<div class="row"><div class="code">IMPRESSION<span class="n">Longues impressions</span></div><div>
+<h2>Une grande impression s'interrompt</h2>
+<p>Laissez l'application ouverte pendant la préparation : iOS met en pause les applications en arrière-plan. En cas de coupure, l'application se reconnecte seule ; le bouton « Arrêter » conserve les mails déjà mis en page. Pour un très gros lot, préférez « PDF », vérifiez le nombre de pages, puis imprimez depuis Fichiers.</p>
+</div></div>
+<div class="row"><div class="code">IMPRESSION<span class="n">Images</span></div><div>
+<h2>Une image n'apparaît pas</h2>
+<p>Les images sont chargées depuis le serveur de l'expéditeur ; si elles n'arrivent pas dans les quelques secondes prévues (ou si le lien n'existe plus), elles sont simplement omises pour ne pas laisser de grand cadre vide.</p>
+</div></div>
+<div class="row"><div class="code">DONNÉES<span class="n">Confidentialité</span></div><div>
+<h2>Mes données sont-elles en sécurité ?</h2>
+<p>Vos identifiants restent dans le trousseau de votre iPhone et l'application se connecte directement à votre messagerie, sans serveur intermédiaire. Rien n'est collecté par JB App. Détails dans la <a class="inline" href="politique-confidentialite.html">politique de confidentialité</a>.</p>
+</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot-row">
+<div class="foot-links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Politique de confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="mailto:imprimemails@jb-app.fr">imprimemails@jb-app.fr</a></div>
+<div class="copy">© 2026 JB App — ImprimeMails</div>
+</div></footer>
+</body>
+</html>

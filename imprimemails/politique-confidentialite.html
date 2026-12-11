@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — ImprimeMails</title>
+<link rel="canonical" href="https://jb-app.fr/imprimemails/politique-confidentialite.html">
+<meta name="description" content="Politique de confidentialité d'ImprimeMails : aucune donnée collectée, identifiants dans le trousseau de l'iPhone, connexion directe à votre messagerie.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EEECE0; --ink:#17241C; --ink-soft:#4A5548; --rule:#CFCABA; --card:#FCFBF6;
+    --accent:#2F6FD6; --accent-deep:#1B4FA8;
+    --radius:14px;
+    --serif:'Fraunces', serif;
+    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono:'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.55; -webkit-font-smoothing:antialiased;
+    background-image:linear-gradient(var(--paper), var(--paper)), repeating-linear-gradient(180deg, transparent, transparent 37px, rgba(23,36,28,0.05) 38px);}
+  a{color:inherit;}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 28px;}
+  @media (max-width:640px){ .wrap{padding:0 16px;} }
+  header.nav{position:sticky; top:0; z-index:50; background:rgba(238,236,224,0.86); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule);}
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1040px; margin:0 auto;}
+  @media (max-width:640px){ .nav-inner{padding:14px 16px;} }
+  .brand{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:-0.01em; text-decoration:none;}
+  .brand-logo{width:28px; height:28px; border-radius:8px; display:block; object-fit:cover;}
+  nav.links{display:flex; gap:28px; font-size:14.5px;}
+  nav.links a{text-decoration:none; color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:2px; transition:border-color .15s ease, color .15s ease;}
+  nav.links a:hover{color:var(--ink); border-color:var(--ink);}
+  @media (max-width:640px){ nav.links{display:none;} }
+  .eyebrow{font-family:var(--mono); font-size:12.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--accent-deep); font-weight:600; display:flex; align-items:center; gap:10px; margin-bottom:18px;}
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--accent-deep);}
+  h1{font-family:var(--serif); font-weight:600; font-size:clamp(30px, 4.6vw, 50px); line-height:1.06; letter-spacing:-0.015em; margin:0 0 18px;}
+  h1 em{font-style:italic; font-weight:500; color:var(--accent-deep);}
+  h2{font-family:var(--serif); font-weight:600; font-size:clamp(22px,3vw,30px); letter-spacing:-0.01em; margin:0 0 10px;}
+  .lede{font-size:17px; color:var(--ink-soft); max-width:58ch; margin:0;}
+  .page-head{padding:64px 0 40px;}
+  .updated{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); margin-top:18px;}
+  .section{padding:8px 0 64px;}
+  .ledger{border-top:1px solid var(--ink);}
+  .row{display:grid; grid-template-columns:120px 1fr; gap:24px; padding:24px 0; border-bottom:1px solid var(--rule);}
+  @media (max-width:640px){ .row{grid-template-columns:1fr; gap:8px;} }
+  .row .code{font-family:var(--mono); font-size:12.5px; font-weight:600; color:var(--accent-deep); letter-spacing:.04em; padding-top:3px;}
+  .row .code .n{display:block; color:var(--ink-soft); font-weight:400; font-size:11px; margin-top:3px;}
+  .row h2, .row h3{font-family:var(--sans); font-weight:600; font-size:17px; margin:0 0 8px;}
+  .row p{margin:0 0 12px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row p:last-child{margin-bottom:0;}
+  .row ul{margin:0 0 12px; padding-left:20px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row ul li{margin-bottom:6px;}
+  .row a.inline, .lede a.inline{color:var(--accent-deep); text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:2px;}
+  .row a.inline:hover{text-decoration-color:var(--accent-deep);}
+  code{font-family:var(--mono); font-size:13.5px; background:rgba(23,36,28,0.06); padding:1px 6px; border-radius:5px;}
+  .hero{padding:72px 0 56px;}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px;} }
+  .hero-logo{width:160px; height:160px; border-radius:36px; box-shadow:0 24px 60px -20px rgba(23,36,28,0.35); display:block; margin:0 auto;}
+  .status{display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:13.5px; font-weight:500; background:var(--ink); color:var(--paper); padding:12px 18px; border-radius:999px; margin-top:30px;}
+  .status .dot{width:7px; height:7px; border-radius:50%; background:#E2B93B; box-shadow:0 0 0 3px rgba(226,185,59,0.25);}
+  .features{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  @media (max-width:860px){ .features{grid-template-columns:1fr;} }
+  .feature{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius); padding:24px 22px;}
+  .feature .n{font-family:var(--mono); font-size:11.5px; color:var(--accent-deep); font-weight:600; letter-spacing:.06em; margin-bottom:10px;}
+  .feature h3{font-family:var(--sans); font-weight:600; font-size:16.5px; margin:0 0 8px;}
+  .feature p{margin:0; color:var(--ink-soft); font-size:14.5px;}
+  .trust{background:var(--ink); color:var(--paper); padding:48px 0;}
+  .trust-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
+  @media (max-width:760px){ .trust-grid{grid-template-columns:repeat(2,1fr);} }
+  .trust .n{font-family:var(--mono); font-size:11px; color:#A9BEDF; letter-spacing:.08em; margin-bottom:8px;}
+  .trust p{margin:0; font-family:var(--serif); font-size:16.5px; line-height:1.35;}
+  footer{padding:44px 0 56px; border-top:1px solid var(--rule);}
+  .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
+  .foot-links{display:flex; flex-wrap:wrap; gap:22px; font-size:14px; color:var(--ink-soft);}
+  .foot-links a{text-decoration:none;}
+  .foot-links a:hover{text-decoration:underline;}
+  .copy{font-size:13px; color:var(--ink-soft); font-family:var(--mono);}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+<a class="brand" href="./"><img src="logo.png" alt="" class="brand-logo">ImprimeMails</a>
+<nav class="links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Confidentialité</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap">
+<div class="eyebrow">Vie privée</div><h1>Politique de confidentialité</h1>
+<p class="lede">ImprimeMails fonctionne entièrement sur votre iPhone : vos mails et vos identifiants ne passent jamais par nous.</p>
+<div class="updated">Dernière mise à jour — 11 décembre 2026</div></div></section>
+<section class="section"><div class="wrap"><div class="ledger">
+<div class="row"><div class="code">ART. 01<span class="n">Responsable</span></div><div>
+<p>ImprimeMails (« l'application ») est éditée par <strong>JB App</strong>, entreprise individuelle de Jacky Brossard, Paris. Cette politique explique quelles données l'application utilise, où elles se trouvent et quels sont vos droits.</p>
+<p>Contact : <a class="inline" href="mailto:imprimemails@jb-app.fr">imprimemails@jb-app.fr</a></p>
+</div></div>
+<div class="row"><div class="code">ART. 02<span class="n">En résumé</span></div><div>
+<p><strong>JB App ne collecte aucune donnée.</strong> L'application n'a ni serveur, ni compte utilisateur, ni statistiques d'utilisation, ni publicité, ni outil de suivi. Tout ce que l'application manipule reste sur votre iPhone ou chez votre propre fournisseur de messagerie.</p>
+</div></div>
+<div class="row"><div class="code">ART. 03<span class="n">Identifiants</span></div><div>
+<p>Pour accéder à vos mails, vous indiquez pour chaque compte : votre adresse, l'adresse du serveur de messagerie et un mot de passe (de préférence un « mot de passe d'application » propre à ImprimeMails).</p>
+<ul>
+<li>Le mot de passe est enregistré uniquement dans le <strong>trousseau sécurisé de votre iPhone</strong>, réservé à cet appareil : il n'est ni synchronisé, ni sauvegardé ailleurs, ni transmis à JB App.</li>
+<li>Il n'est envoyé qu'à votre fournisseur de messagerie, au moment de la connexion.</li>
+</ul>
+</div></div>
+<div class="row"><div class="code">ART. 04<span class="n">Vos mails</span></div><div>
+<p>L'application se connecte <strong>directement</strong> au serveur de votre fournisseur (Apple iCloud, Google Gmail, Yahoo ou le serveur IMAP que vous avez indiqué), par une connexion chiffrée (TLS). Aucun intermédiaire n'intervient.</p>
+<ul>
+<li>Les en-têtes des mails trouvés (expéditeur, objet, date) sont affichés à l'écran le temps de votre recherche.</li>
+<li>Le contenu des mails que vous choisissez d'imprimer est téléchargé, mis en page sur l'iPhone, puis oublié : seul le document PDF obtenu est conservé.</li>
+<li>L'utilisation de votre messagerie reste soumise à la politique de confidentialité de votre fournisseur.</li>
+</ul>
+</div></div>
+<div class="row"><div class="code">ART. 05<span class="n">Images</span></div><div>
+<p>Pour reproduire fidèlement la mise en page, les images contenues dans un mail (logos, photos) sont chargées depuis les serveurs de l'expéditeur au moment de l'impression, comme le ferait une application de messagerie. Certains expéditeurs peuvent ainsi savoir que leur mail a été affiché.</p>
+</div></div>
+<div class="row"><div class="code">ART. 06<span class="n">Sur l'iPhone</span></div><div>
+<p>Sont enregistrés localement, dans l'espace privé de l'application :</p>
+<ul>
+<li>la liste de vos comptes (sans les mots de passe, qui sont dans le trousseau) ;</li>
+<li>vos recherches récentes ;</li>
+<li>l'historique de vos impressions et les documents PDF correspondants.</li>
+</ul>
+<p>Vous pouvez supprimer chaque élément depuis l'application. La suppression de l'application efface l'ensemble de ces données.</p>
+</div></div>
+<div class="row"><div class="code">ART. 07<span class="n">Modifications</span></div><div>
+<p>La recherche et l'impression ne modifient rien dans votre messagerie : les dossiers sont ouverts en lecture seule et aucun mail n'est marqué comme lu.</p>
+<p>Seule exception : le bouton « Supprimer les doublons », après votre confirmation, déplace les exemplaires en double d'un même mail vers la corbeille de votre messagerie (un exemplaire est toujours conservé ; les comptes Gmail ne sont jamais modifiés).</p>
+</div></div>
+<div class="row"><div class="code">ART. 08<span class="n">Partage</span></div><div>
+<p>Les documents ne quittent l'application que si vous le décidez : impression, enregistrement dans Fichiers ou partage via le menu de partage d'iOS.</p>
+</div></div>
+<div class="row"><div class="code">ART. 09<span class="n">Vos droits</span></div><div>
+<p>JB App ne détenant aucune donnée vous concernant, il n'y a rien à consulter, rectifier ou effacer de notre côté. Vous gardez la maîtrise complète : supprimez un compte dans l'application pour effacer ses identifiants, et révoquez le mot de passe d'application chez votre fournisseur si vous le souhaitez. Pour toute question : <a class="inline" href="mailto:imprimemails@jb-app.fr">imprimemails@jb-app.fr</a>.</p>
+</div></div>
+<div class="row"><div class="code">ART. 10<span class="n">Mineurs</span></div><div>
+<p>L'application n'est pas spécifiquement destinée aux enfants et ne collecte aucune donnée les concernant.</p>
+</div></div>
+<div class="row"><div class="code">ART. 11<span class="n">Évolutions</span></div><div>
+<p>Cette politique peut être mise à jour si l'application évolue. La date de dernière mise à jour figure en haut de cette page.</p>
+</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot-row">
+<div class="foot-links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Politique de confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="mailto:imprimemails@jb-app.fr">imprimemails@jb-app.fr</a></div>
+<div class="copy">© 2026 JB App — ImprimeMails</div>
+</div></footer>
+</body>
+</html>
