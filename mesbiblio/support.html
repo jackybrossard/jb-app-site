@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assistance — MesBiblio</title>
+<link rel="canonical" href="https://jb-app.fr/mesbiblio/support.html">
+<meta name="description" content="Assistance MesBiblio : ajouter un livre, ISBN introuvable, lieux, prêts et emprunts, synchronisation iCloud, exports, achat et contact.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EEECE0; --ink:#17241C; --ink-soft:#4A5548; --rule:#CFCABA; --card:#FCFBF6;
+    --accent:#A8394A; --accent-deep:#8E2C3A;
+    --radius:14px;
+    --serif:'Fraunces', serif;
+    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono:'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.55; -webkit-font-smoothing:antialiased;
+    background-image:linear-gradient(var(--paper), var(--paper)), repeating-linear-gradient(180deg, transparent, transparent 37px, rgba(23,36,28,0.05) 38px);}
+  a{color:inherit;}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 28px;}
+  @media (max-width:640px){ .wrap{padding:0 16px;} }
+  header.nav{position:sticky; top:0; z-index:50; background:rgba(238,236,224,0.86); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule);}
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1040px; margin:0 auto;}
+  @media (max-width:640px){ .nav-inner{padding:14px 16px;} }
+  .brand{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:-0.01em; text-decoration:none;}
+  .brand-logo{width:28px; height:28px; border-radius:8px; display:block; object-fit:cover;}
+  nav.links{display:flex; gap:28px; font-size:14.5px;}
+  nav.links a{text-decoration:none; color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:2px; transition:border-color .15s ease, color .15s ease;}
+  nav.links a:hover{color:var(--ink); border-color:var(--ink);}
+  @media (max-width:640px){ nav.links{display:none;} }
+  .eyebrow{font-family:var(--mono); font-size:12.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--accent-deep); font-weight:600; display:flex; align-items:center; gap:10px; margin-bottom:18px;}
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--accent-deep);}
+  h1{font-family:var(--serif); font-weight:600; font-size:clamp(30px, 4.6vw, 50px); line-height:1.06; letter-spacing:-0.015em; margin:0 0 18px;}
+  h1 em{font-style:italic; font-weight:500; color:var(--accent-deep);}
+  h2{font-family:var(--serif); font-weight:600; font-size:clamp(22px,3vw,30px); letter-spacing:-0.01em; margin:0 0 10px;}
+  .lede{font-size:17px; color:var(--ink-soft); max-width:58ch; margin:0;}
+  .page-head{padding:64px 0 40px;}
+  .updated{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); margin-top:18px;}
+  .section{padding:8px 0 64px;}
+  .ledger{border-top:1px solid var(--ink);}
+  .row{display:grid; grid-template-columns:120px 1fr; gap:24px; padding:24px 0; border-bottom:1px solid var(--rule);}
+  @media (max-width:640px){ .row{grid-template-columns:1fr; gap:8px;} }
+  .row .code{font-family:var(--mono); font-size:12.5px; font-weight:600; color:var(--accent-deep); letter-spacing:.04em; padding-top:3px;}
+  .row .code .n{display:block; color:var(--ink-soft); font-weight:400; font-size:11px; margin-top:3px;}
+  .row h2, .row h3{font-family:var(--sans); font-weight:600; font-size:17px; margin:0 0 8px;}
+  .row p{margin:0 0 12px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row p:last-child{margin-bottom:0;}
+  .row ul{margin:0 0 12px; padding-left:20px; color:var(--ink-soft); font-size:15px; max-width:66ch;}
+  .row ul li{margin-bottom:6px;}
+  .row a.inline, .lede a.inline{color:var(--accent-deep); text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:2px;}
+  .row a.inline:hover{text-decoration-color:var(--accent-deep);}
+  code{font-family:var(--mono); font-size:13.5px; background:rgba(23,36,28,0.06); padding:1px 6px; border-radius:5px;}
+  .hero{padding:72px 0 56px;}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px;} }
+  .hero-logo{width:160px; height:160px; border-radius:36px; box-shadow:0 24px 60px -20px rgba(23,36,28,0.35); display:block; margin:0 auto;}
+  .status{display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:13.5px; font-weight:500; background:var(--ink); color:var(--paper); padding:12px 18px; border-radius:999px; margin-top:30px;}
+  .status .dot{width:7px; height:7px; border-radius:50%; background:#E2B93B; box-shadow:0 0 0 3px rgba(226,185,59,0.25);}
+  .features{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  @media (max-width:860px){ .features{grid-template-columns:1fr;} }
+  .feature{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius); padding:24px 22px;}
+  .feature .n{font-family:var(--mono); font-size:11.5px; color:var(--accent-deep); font-weight:600; letter-spacing:.06em; margin-bottom:10px;}
+  .feature h3{font-family:var(--sans); font-weight:600; font-size:16.5px; margin:0 0 8px;}
+  .feature p{margin:0; color:var(--ink-soft); font-size:14.5px;}
+  .trust{background:var(--ink); color:var(--paper); padding:48px 0;}
+  .trust-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
+  @media (max-width:760px){ .trust-grid{grid-template-columns:repeat(2,1fr);} }
+  .trust .n{font-family:var(--mono); font-size:11px; color:#E6B9C0; letter-spacing:.08em; margin-bottom:8px;}
+  .trust p{margin:0; font-family:var(--serif); font-size:16.5px; line-height:1.35;}
+  footer{padding:44px 0 56px; border-top:1px solid var(--rule);}
+  .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
+  .foot-links{display:flex; flex-wrap:wrap; gap:22px; font-size:14px; color:var(--ink-soft);}
+  .foot-links a{text-decoration:none;}
+  .foot-links a:hover{text-decoration:underline;}
+  .copy{font-size:13px; color:var(--ink-soft); font-family:var(--mono);}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+<a class="brand" href="./"><img src="logo.png" alt="" class="brand-logo">MesBiblio</a>
+<nav class="links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Confidentialité</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap">
+<div class="eyebrow">Assistance</div><h1>Besoin d'aide ?</h1>
+<p class="lede">Les réponses aux questions les plus fréquentes sur MesBiblio.</p></div></section>
+<section class="section"><div class="wrap"><div class="ledger">
+<div class="row"><div class="code">ÉCRIRE<span class="n">Contact</span></div><div>
+<p>Une question, un problème, une idée d'amélioration ? Écrivez-nous : <a class="inline" href="mailto:mesbiblio@jb-app.fr">mesbiblio@jb-app.fr</a>. Nous répondons généralement sous quelques jours.</p>
+</div></div>
+<div class="row"><div class="code">DÉBUTER<span class="n">Lieux</span></div><div>
+<h2>Créer mes lieux (Paris, Venise…)</h2>
+<p>Au premier lancement, créez au moins un lieu. Ensuite, le bouton « Gérer les lieux » permet d'en ajouter, de les renommer, de les réordonner (glisser sur iPhone et iPad, flèches ↑ ↓ sur Mac) et de les supprimer. Supprimer un lieu ne supprime pas ses livres : ils restent visibles, sans lieu.</p>
+</div></div>
+<div class="row"><div class="code">AJOUTER<span class="n">Scanner</span></div><div>
+<h2>Ajouter un livre</h2>
+<p>Touchez le bouton de scan et visez le code-barres (ISBN, commençant par 978 ou 979). La fiche se remplit : vérifiez-la et complétez-la, puis touchez « Ajouter ». Vous pouvez aussi taper l'ISBN (tirets et espaces facultatifs) ou tout saisir à la main.</p>
+<p>Si le livre est déjà dans votre bibliothèque, MesBiblio vous le signale et propose d'ajouter un 2e exemplaire ou de déplacer l'existant vers un autre lieu.</p>
+</div></div>
+<div class="row"><div class="code">AJOUTER<span class="n">Introuvable</span></div><div>
+<h2>L'ISBN ne donne rien</h2>
+<p>C'est fréquent pour les livres très récents (pas encore référencés par la BnF) ou publiés par de petits éditeurs. Saisissez le titre et l'auteur, puis touchez « Rechercher par titre et auteur » : MesBiblio complète la fiche d'après une autre édition (vérifiez l'éditeur et l'année). Le bouton « Chercher sur le web » ouvre Google, Babelio ou leslibraires.fr.</p>
+</div></div>
+<div class="row"><div class="code">AJOUTER<span class="n">Couverture</span></div><div>
+<h2>Couverture et 4e de couverture</h2>
+<p>Choisissez une photo ou photographiez la couverture. Pour le résumé, photographiez la 4e de couverture : le texte est lu automatiquement. Cadrez au plus près du texte, bien à plat et sans ombre, pour un meilleur résultat.</p>
+<p>Pour reprendre une image trouvée sur le web : appui long sur l'image dans Safari → « Ajouter à Photos », puis « Choisir une photo » dans MesBiblio.</p>
+</div></div>
+<div class="row"><div class="code">SUIVRE<span class="n">Lectures</span></div><div>
+<h2>Lu, en cours, à lire</h2>
+<p>Touchez la pastille de statut d'un livre pour le changer, ou utilisez « Commencer », « Terminer » et « Lecture passée » dans sa fiche. Chaque lecture peut recevoir une note personnelle.</p>
+</div></div>
+<div class="row"><div class="code">SUIVRE<span class="n">Prêts</span></div><div>
+<h2>Prêter un livre</h2>
+<p>Dans la fiche du livre, « Prêter » enregistre l'emprunteur, la date de sortie et la date de retour prévue. Le filtre « Prêtés » regroupe les livres sortis, « En retard » ceux dont la date est dépassée.</p>
+</div></div>
+<div class="row"><div class="code">SUIVRE<span class="n">Emprunts</span></div><div>
+<h2>Les livres qu'on me prête</h2>
+<p>Créez un lieu (par exemple « Emprunts ») et activez « Livres empruntés » dans la gestion des lieux. Les fiches de ce lieu indiquent alors le prêteur (bibliothèque ou particulier), la date d'emprunt, la date de retour, l'endroit où le livre est rangé chez vous, et peuvent ajouter un rappel au calendrier une semaine et deux jours avant la date de retour.</p>
+</div></div>
+<div class="row"><div class="code">APPAREILS<span class="n">Synchronisation</span></div><div>
+<h2>Mes livres n'apparaissent pas sur mon autre appareil</h2>
+<ul>
+<li>Utilisez le même identifiant Apple sur tous vos appareils, avec iCloud activé pour MesBiblio (Réglages → votre nom → iCloud).</li>
+<li>Laissez l'application ouverte quelques minutes, avec une connexion internet : la synchronisation se fait en arrière-plan. L'état est indiqué en bas de la barre latérale sur iPad et Mac.</li>
+<li>Les couvertures, plus lourdes, peuvent arriver un peu après les fiches.</li>
+</ul>
+</div></div>
+<div class="row"><div class="code">EXPORTER<span class="n">Tableur et PDF</span></div><div>
+<h2>Exporter, imprimer, sauvegarder</h2>
+<p>Le bouton de partage ouvre « Exporter / Importer » : tableur CSV (colonnes au choix, lisible par Numbers et Excel), PDF (catalogue avec couvertures, liste simplifiée ou fiches détaillées), dans l'ordre affiché à l'écran. La sauvegarde complète réunit tout dans un seul fichier.</p>
+</div></div>
+<div class="row"><div class="code">EXPORTER<span class="n">Restaurer</span></div><div>
+<h2>Restaurer une sauvegarde</h2>
+<p>« Ajouter les livres manquants » conserve votre bibliothèque et n'ajoute que les livres absents. « Tout remplacer » efface d'abord la bibliothèque, sur tous vos appareils synchronisés : faites une sauvegarde de l'état actuel avant.</p>
+</div></div>
+<div class="row"><div class="code">ACHAT<span class="n">Version complète</span></div><div>
+<h2>Gratuit ou payant ?</h2>
+<p>MesBiblio est gratuit pour gérer jusqu'à 10 livres, avec toutes les fonctions. Un achat unique, sans abonnement, débloque une bibliothèque illimitée sur iPhone, iPad et Mac avec le même identifiant Apple. Les livres déjà saisis restent toujours consultables, modifiables et exportables.</p>
+</div></div>
+<div class="row"><div class="code">ACHAT<span class="n">Restaurer</span></div><div>
+<h2>J'ai changé d'appareil ou réinstallé l'app</h2>
+<p>L'achat est reconnu automatiquement avec le même identifiant Apple. Sinon : bouton de partage → « Exporter / Importer » → « Restaurer un achat ».</p>
+</div></div>
+<div class="row"><div class="code">DONNÉES<span class="n">Confidentialité</span></div><div>
+<h2>Mes données sont-elles en sécurité ?</h2>
+<p>Votre bibliothèque reste sur vos appareils et dans votre iCloud privé. Rien n'est collecté par JB App. Détails dans la <a class="inline" href="politique-confidentialite.html">politique de confidentialité</a>.</p>
+</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot-row">
+<div class="foot-links"><a href="./">Accueil</a><a href="support.html">Assistance</a><a href="politique-confidentialite.html">Politique de confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="mailto:mesbiblio@jb-app.fr">mesbiblio@jb-app.fr</a></div>
+<div class="copy">© 2026 JB App — MesBiblio</div>
+</div></footer>
+</body>
+</html>
