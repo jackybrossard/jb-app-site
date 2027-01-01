@@ -62,7 +62,9 @@
   @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px;} }
   .hero-logo{width:160px; height:160px; border-radius:36px; box-shadow:0 24px 60px -20px rgba(23,36,28,0.35); display:block; margin:0 auto;}
   .status{display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:13.5px; font-weight:500; background:var(--ink); color:var(--paper); padding:12px 18px; border-radius:999px; margin-top:30px;}
-  .status .dot{width:7px; height:7px; border-radius:50%; background:#E2B93B; box-shadow:0 0 0 3px rgba(226,185,59,0.25);}
+  .status .dot{width:7px; height:7px; border-radius:50%; background:#4CAF68; box-shadow:0 0 0 3px rgba(76,175,104,0.28);}
+  a.status{text-decoration:none;} a.status:hover{opacity:.88;}
+  .status-note{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); margin-top:12px;}
   .features{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
   @media (max-width:860px){ .features{grid-template-columns:1fr;} }
   .feature{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius); padding:24px 22px;}
@@ -93,7 +95,8 @@
 <div class="eyebrow">Application iPhone, iPad et Mac</div>
 <h1>Votre bibliothèque, <em>partout avec vous.</em></h1>
 <p class="lede">MesBiblio catalogue vos livres en un geste : scannez le code-barres, la fiche est pré-remplie avec ce que trouvent les catalogues (titre, auteurs, éditeur, collection, couverture, résumé), et la recherche web intégrée aide à compléter le reste. Rangez vos livres par lieu, suivez vos lectures et n'oubliez plus jamais à qui vous avez prêté un livre.</p>
-<div class="status"><span class="dot"></span>Bientôt sur l'App Store</div>
+<a class="status" href="https://apps.apple.com/app/mesbiblio/id6846696123" rel="noopener"><span class="dot"></span>Télécharger sur l'App Store</a>
+<p class="status-note">iPhone et iPad · version Mac très bientôt · gratuit jusqu'à 10 livres</p>
 </div>
 <div><img class="hero-logo" src="logo.png" alt="Icône de MesBiblio" width="160" height="160"></div>
 </div></section>
